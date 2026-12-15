@@ -47,9 +47,9 @@
 #define CreateArenaBorders(x1,y1,x2,y2) "SVAL 0x1 x1; SVAL 0x2 x2; SVAL 0x3 y1; SVAL 0x4 y2; ASMC TilemapBordersASMC|1;  AddTrap(LightRuneTrapID,x1,y1);AddTrap(LightRuneTrapID,x2,y1);AddTrap(LightRuneTrapID,x1,y2);AddTrap(LightRuneTrapID,x2,y2);RefreshLightRunes"
 #define CreateArenaSingleCorner(x,y) "SVAL 0x1 x; SVAL 0x2 y; ASMC TilemapBordersSingleCornerASMC|1;AddTrap(LightRuneTrapID,x,y);RefreshLightRunes"
 //second clears traps
-#define ClearArenaBorders "ASMC ClearLightRunes|1; RefreshLightRunes; ASMC 0x8019A65; ASMC HealPlayersASMC|1"
+#define ClearArenaBorders "ASMC ClearLightRunes|1; RefreshLightRunes; ASMC 0x8019A65; ASMC HealPlayersASMC|1; CLEN 0"
 #define ResetTurncount "SVAL 1 1; ASMC SetTurncountASMC|1"
-#define BeginCombatEncounter "ResetTurncount; ASMC RepairModeRefreshASMC|1; ENUF 0x6; ENUF WaitEventTrapsFlag; FADI 16; CLEA 0"
+#define BeginCombatEncounter "ResetTurncount; ASMC RepairModeRefreshASMC|1; ENUF 0x6; ENUF WaitEventTrapsFlag; FADI 16; CLEA 0; CLEN 0"
 #define WarpNathan(x,y)	"SET_ACTIVE Nathan; SVAL 0x2 Nathan; CALL 0x9EE51C; WM_WAITFORFX; CAM1 [x,y]; WM_WAITFORCAM; SVAL 0xB y*0x10000+x; WARP_IN; STAL 20; MOVE 0xFFFF Nathan [x,y]; ENUN; WM_WAITFORFX; STAL 12; NathanIsHere"
 #define SilentWarpNathan(x,y)	"SET_ACTIVE Nathan; FADI 16; CAM1 [x,y]; WM_WAITFORCAM; MOVE 0xFFFF Nathan [x,y]; ENUN; FADU 16"
 
@@ -403,6 +403,14 @@ CAM1 0xFFFF
 PlayEmotionEffect(AngryEffect)
 SOUN 0xD5
 STAL 0x16
+EndEvent
+
+ALIGN 4
+ForagerEvent:
+CAM1 0xFFFF
+PlayEmotionEffect(MusicNoteEffect)
+GIVEITEMTO 0xFFFF
+STAL 0x4
 EndEvent
 
 ALIGN 4

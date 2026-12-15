@@ -1,0 +1,90 @@
+##Guild_Compass_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Compass]
+Compass here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Compass]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Compass]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Compass]
+return here[A][X]
+
+##Guild_Katrin_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Katrin]
+Katrin here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Katrin]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Katrin]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Katrin]
+return here[A][X]
+
+##Guild_Sharon_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Sharon]
+Sharon here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Sharon]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Sharon]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Sharon]
+return here[A][X]
+
+##Guild_Ember_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Ember]
+Ember here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Ember]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Ember]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Ember]
+return here[A][X]
+
+##Guild_Brugaris_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Brugaris]
+Brugaris here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Brugaris]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Brugaris]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Brugaris]
+return here[A][X]
+
+##Guild_Tenney_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Tenney]
+Tenney here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Tenney]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Tenney]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Tenney]
+return here[A][X]
+
+##Guild_Vitruvius_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Vitruvius]
+Vitruvius here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Vitruvius]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Vitruvius]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Vitruvius]
+return here[A][X]

@@ -730,10 +730,10 @@ the encroaching end.[A][X]
 ##C7AstoriaDeath
 [MidLeft][Astoria]
 I did what I could[...][AN]
-If I brought us[...][N]
+If I brought us[N]
 one step closer[...][AN][EyesClose][ToggleSmile]
 One step[...] to the edge[...][N]
-That is[...] enough[...][A][X]
+That is enough[...][A][X]
 
 ##C7XavensBattle
 [MidLeft][Xavens]

@@ -144,6 +144,7 @@
 #define MaulClaw 0x90
 #define Petrigaze 0x91
 #define Petrigas 0x92
+#define Ecstasaura 0x93
 #define ScissorWrath 0x99
 #define EnemyWatching 0x9A
 #define AtrocityScales 0x9B

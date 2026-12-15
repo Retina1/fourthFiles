@@ -25,7 +25,7 @@ Seared Prayers[X]
 A Step Into[N]
 Glassy Abyss[X]
 ##Floor_S3F3
-Growing Numb[N]
+Wings Alift[N]
 in the Cold[X]
 ##Floor_S3F4
 The Boundless[N]
@@ -90,8 +90,7 @@ Revelations[N]
 Amidst Ruin[X]
 
 //f1 - shimmering style warpmaze
-//f2-3 - paired hell torture maze
-//f4 - 
+//f3-4 - paired hell torture maze
 //f7 - puzzle using the market entry code, resets dungeon if you fail
 //f8 - superboss ratatoskr
 ##Floor_S6F1

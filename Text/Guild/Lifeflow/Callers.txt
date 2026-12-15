@@ -1,0 +1,90 @@
+##Guild_DreadJenny_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][DreadJenny]
+DreadJenny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][DreadJenny]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][DreadJenny]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][DreadJenny]
+return here[A][X]
+
+##Guild_Quinn_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Quinn]
+Quinn here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Quinn]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Quinn]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Quinn]
+return here[A][X]
+
+##Guild_Margitte_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Margitte]
+Margitte here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Margitte]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Margitte]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Margitte]
+return here[A][X]
+
+##Guild_Damien_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Damien]
+Damien here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Damien]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Damien]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Damien]
+return here[A][X]
+
+##Guild_MeansDeath_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][MeansDeath]
+MeansDeath here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][MeansDeath]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][MeansDeath]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][MeansDeath]
+return here[A][X]
+
+##Guild_TheUnexpected_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][TheUnexpected]
+TheUnexpected here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][TheUnexpected]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][TheUnexpected]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][TheUnexpected]
+return here[A][X]
+
+##Guild_Mimi_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Mimi]
+Mimi here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Mimi]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Mimi]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Mimi]
+return here[A][X]

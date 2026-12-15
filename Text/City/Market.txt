@@ -27,6 +27,31 @@ Have a look around![A][X]
 [MidLeft][Nathan][MidRight][Monk]
 Until next time![A][X]
 
+##UnlockLifeflowClasses
+[FarLeft][TheUnexpected][Left][Nathan][MidRight][Monk][FarLeft]
+[...]I await you.[AN][Left]
+What in the[...]?[AN][Close][MoveRight][Clear][Nathan]
+Who's there?[AN][MidRight][MoveFarRight]
+Ah, right. Forgot to mention.[N]
+That salad was a fundraiser.[AN]
+Buying it was a donation to[N]
+the famed Lifeflow League,[AN]
+and I guess you're the first[N]
+one to actually do it.[AN][FarLeft][MoveLeft]
+[...]Enter it of[N]
+your own free will.[AN][Right]
+Wha[...]? What's this?[N]
+A membership card?[AN]
+That means more options[N]
+for [Guild][...][AN]
+Thank you[...] Who are[N]
+you, exactly?[AN][Left]
+One's self is a small and[N]
+insignificant sacrifice.[AN][Clear][Right]
+How strange.[AN][FarRight]
+You get used to it.[A][X]
+
+
 ##BlackMarketUnlocked
 [MidLeft][Nathan][MidRight][Monk]
 Alright, I get it![AN]
@@ -52,12 +77,12 @@ the marketplace.[X]
 
 ##PurchaseConfirm
 [MidLeft][Nathan][MidRight][Monk]
-You have [G] gold. Want this?[N]
+You've [G] gold. Want this?[N]
 [No][X]
 
 ##NotEnoughMoney
 [MidLeft][Nathan][MidRight][Monk]
-You have [G] gold.[N]
+You've [G] gold.[N]
 That's not enough. Sorry![A][X]
 
 ##VisitAllMarket1 ^
@@ -94,7 +119,7 @@ ask how many doses it has left.[X]
 Theoretical First Aid ([_7][_5][_0] Gold)[X]
 ##VisitS1xMarket1Desc
 An essay examining battlefield aid[N]
-from a conceptualized point of view.[N]
+from a theorealized point of view.[N]
 ...Whatever the hell that means.[X]
 //broadaxe
 ##VisitS1xMarket2 ^
@@ -166,11 +191,25 @@ kind of spice. Just clarifying.[X]
 
 //inedible leaf
 ##Visit10xMarket1 ^
-Lifeflow Salad ([_5][_5][_0] Gold)[X]
+Lifeflow Salad ([_1][_1][_5][_0] Gold)[X]
 ##Visit10xMarket1Desc
 A healthy salad prepared by and for[N]
 the Lifeflow League, primarily made[N]
 up of high-quality dried vegetables.[X]
+//type 0
+##Visit10xMarket2 ^
+Illicit Blade ([_8][_0][_0] Gold)[X]
+##Visit10xMarket2Desc
+A blade that the Asketan government[N]
+really would rather not have public.[N]
+Sucks to be the government, I guess.[X]
+//inedible leaf
+##Visit10xMarket3 ^
+Shining Sword ([_7][_2][_0] Gold)[X]
+##Visit10xMarket3Desc
+A sword with a healthy yellow glow.[N]
+Supposedly it kills monsters, but[N]
+doesn't every sword do that?[X]
 
 //fiction scroll
 ##VisitS3xMarket1 ^

@@ -300,8 +300,8 @@ Seraph,Sky Squadron,None,1.2x Atk/AS/Hit/Avo/Def per deployed flier.,1,Passive,X
 ,Lunging Lance,Winged Gallop 1,"Strike, then swap with your target.",3,Attack,X,PostBattle
 ,Mercy's Wings,"PROMO, Holy Lance 3, Resilient Wings 2","Give HP to a critically low ally, then buff all stats.",3,Active (Buff),X,
 ,Javelin of Light,"Tempest Lance 3, Frozen Lance 3",An unerring ranged attack.,5,Attack,X,
-,Soaring Strike,"Swift Wings 2, Lunging Lance 3","Attack, then become untargetable by enemies until next PP.",5,Attack (State),,PostBattle
-,Hope's Lance,"PROMO, Mercy's Wings 3, Soaring Strike 5",Attack and give nearby allies a miracle effect.,5,Attack (State),,PostBattle
+,Soaring Strike,"Swift Wings 2, Lunging Lance 3","Attack, then become untargetable by enemies until next PP.",5,Attack (State),X,PostBattle
+,Hope's Lance,"PROMO, Mercy's Wings 3, Soaring Strike 5",Attack and give nearby allies a miracle effect.,5,Attack (State),X,PostBattle
 ,,,,,,,
 Scale Knight,Retaliatory Wings,None,1.1x Atk when defending.,1,Passive,X,
 Scalemaster,Flying Fortress,None,1.5x Atk/AS/Crit when fighting flying enemies.,1,Passive,X,
@@ -319,37 +319,37 @@ Scalemaster,Flying Fortress,None,1.5x Atk/AS/Crit when fighting flying enemies.,
 ,Firebreathing,"Draconic Fury 2, Flame Smash 3",Call upon dragon to breathe deadly flame.,5,Attack,X,PostBattle
 ,Devour,"PROMO, Firebreathing 5, Clawbinder 5",Call upon dragon to consume enemies whole.,5,Attack,X,
 ,,,,,,,
-Apothecary,Forager,None,Collect healing items when ending turn on turns 1-3.,1,Passive,-,
+Apothecary,Forager,None,Collect healing items when ending turn on turns 1-3.,1,Passive,X,
 Botanist,Harsh Herbs,None,1.5x Atk against debuffed foes.,1,Passive,X,
-,Potent Herbs,Knockout Herb 1,Statuses caused by herbs last 1 extra turn. idk change it,1,Passive (Ailment),,
+,Potent Herbs,Knockout Herb 1,Statuses always hit debuffed foes.,1,Passive (Ailment),X,
 ,Maximize Potential,PROMO,Doubles effectiveness of common Stat+ passives.,1,Passive,X,
-,Sluggish Herb,None,Debuff enemy Spd/Mov.,2,Active (Debuff),,
-,Fragile Herb,None,Debuff enemy Atk/Def.,2,Active (Debuff),,
-,Knockout Herb,"Sluggish Herb 1, Fragile Herb 1",Force enemies into a slumber.,2,Active (Ailment),,
-,Healing Herb,None,Restore HP to a nearby ally.,3,Active (Support),,
-,Refreshing Herb,Healing Herb 2,Removes status afflictions/binds.,3,Active (Support),,
-,Herb Boost,Healing Herb 3,Healed allies get bonus Atk/AS.,3,Passive (Buff),,
-,Smoke Bomb,Knockout Herb 1,A fire attack that can blind enemies.,3,Attack (Ailment),,
-,Fury Herb,"PROMO, Potent Herbs 1, Herb Boost 3",Berserk a unit and massively buff their Atk.,3,Active (Buff),,
-,Corrosive Herb,"Knockout Herb 2, Herb Boost 3",Poison an enemy while debuffing all stats.,5,Active (Debuff),,
-,Trapped Herb,Smoke Bomb 3,Place a devastating herbal mine.,5,Active (Support),,
-,Miracle Herb,"PROMO, Fury Herb 3, Corrosive Herb 5",Afflict all enemies in range with random debuffs/ailments.,5,Active (Debuff),,
+,Sluggish Herb,None,Debuff enemy Spd/Mov.,2,Active (Debuff),X,
+,Fragile Herb,None,Debuff enemy Atk/Def.,2,Active (Debuff),X,
+,Knockout Herb,"Sluggish Herb 1, Fragile Herb 1",Force enemies into a slumber.,2,Active (Ailment),X,
+,Healing Herb,None,Restore HP to a nearby ally.,3,Active (Support),X,
+,Refreshing Herb,Healing Herb 2,Removes status afflictions/binds.,3,Active (Support),X,
+,Herb Boost,Healing Herb 3,Healed allies get bonus Atk/AS.,3,Passive (Buff),X,similar to panacea
+,Smoke Bomb,Knockout Herb 1,A fire attack that can blind enemies.,3,Attack (Ailment),X,
+,Fury Herb,"PROMO, Potent Herbs 1, Herb Boost 3",Berserk a unit and massively buff their Atk.,3,Active (Buff),X,
+,Corrosive Herb,"Knockout Herb 2, Herb Boost 3",A toxic strike that poisons and debuffs.,5,Active (Debuff),X,
+,Trapped Herb,Smoke Bomb 3,Place a devastating herbal mine.,5,Active (Support),X,
+,Miracle Herb,"PROMO, Fury Herb 3, Corrosive Herb 5",Afflict all enemies in range with random debuffs/ailments.,5,Active (Debuff),X,
 ,,,,,,,
-Encircler,Focused Defense,None,1.2x Def while in a Circle state.,1,Passive (State),,
-Arcanist,Life's Flow,None,Allies in Circle's range recover HP passively.,1,Passive (State),,
-,Blessed Guard,Atrophic Circle 2,Allies in Circle's range have 1.2x Atk.,1,Passive (State),,
-,Unrooted,PROMO,User now has 1 Mov in Circle state.,1,Passive (State),,
-,Charming Circle,None,Debuffs Atk/Hit/Crit/AS in area at start of turn.,2,Active (State),,Turn Start
-,Atrophic Circle,Charming Circle 1,Debuffs Def/Luck/Mov in area at start of turn.,2,Active (State),,Turn Start
-,Draining Circle,Atrophic Circle 1,Saps enemy HP in area into user at start of turn.,2,Active (State),,Turn Start
-,Muting Circle,None,Afflicts head bind in an area at start of turn.,3,Active (State),,Turn Start
-,Toxic Circle,None,Afflicts poison in an area at start of turn.,3,Active (State),,Turn Start
-,Slumbering Circle,Muting Circle 2,Afflicts sleep in an area at start of turn.,3,Active (State),,Turn Start
-,Chaos Circle,Toxic Circle 2,Afflicts berserk in an area at start of turn.,3,Active (State),,Turn Start
-,Stoning Circle,"PROMO, Slumbering Circle 3, Chaos Circle 3",Afflicts stone in an area at start of turn.,3,Active (State),,Turn Start
-,Heal Burst,"Charming Circle 1, Muting Circle 1",Cancel circle to heal allies in an area next turn.,5,Active (State),,Turn Start
-,Mighty Burst,"Atrophic Circle 2, Toxic Circle 3",Cancel circle for a powerful attack next turn.,5,Active (State),,Turn Start
-,Cataclysm Burst,"PROMO, Mighty Burst 5, Draining Circle 2",Cancel circle to inflict on entire map next turn.,5,Active (State),,Turn Start
+Encircler,Focused Defense,None,1.2x Def while in a Circle state.,1,Passive (State),X,
+Arcanist,Life's Flow,None,Allies in Circle's range recover HP passively.,1,Passive (State),X,Turn Start
+,Blessed Guard,Atrophic Circle 2,Allies in Circle's range have 1.2x Atk.,1,Passive (State),X,
+,Unrooted,PROMO,User now has 1 Mov in Circle state.,1,Passive (State),X,
+,Charming Circle,None,Debuffs Atk/Hit/Crit/AS in area at start of turn.,2,Active (State),X,
+,Atrophic Circle,Charming Circle 1,Debuffs Def/Luck/Mov in area at start of turn.,2,Active (State),X,
+,Draining Circle,Atrophic Circle 1,Saps enemy HP in area into user at start of turn.,2,Active (State),X,
+,Muting Circle,None,Afflicts head bind in an area at start of turn.,3,Active (State),X,
+,Toxic Circle,None,Afflicts poison in an area at start of turn.,3,Active (State),X,
+,Slumbering Circle,Muting Circle 2,Afflicts sleep in an area at start of turn.,3,Active (State),X,
+,Chaos Circle,Toxic Circle 2,Afflicts berserk in an area at start of turn.,3,Active (State),X,
+,Stoning Circle,"PROMO, Slumbering Circle 3, Chaos Circle 3",Afflicts stone in an area at start of turn.,3,Active (State),X,
+,Heal Burst,"Charming Circle 1, Muting Circle 1",Cancel circle to heal allies in an area next turn.,5,Active (State),X,
+,Mighty Burst,"Atrophic Circle 2, Toxic Circle 3",Cancel circle for a powerful attack next turn.,5,Active (State),X,
+,Cataclysm Burst,"PROMO, Mighty Burst 5, Draining Circle 2",Cancel circle to apply to entire map next turn.,5,Active (State),X,
 ,,,,,,,
 Caller,Call Spirit,None,Use Summon to call a Soul. Soul cap is 3.,1,Active (Support),X,
 Necromancer,Soul Swap,Call Spirit 1,User can swap positions with any Soul/Souldier.,1,Active (Cond.),,

@@ -116,6 +116,8 @@
 #define Quest1_9x_DoneFlag 0x114
 #define Quest2_9x_Flag 0x115
 #define Quest2_9x_DoneFlag 0x116
+#define Quest1_10x_Flag 0x117
+#define Quest1_10x_DoneFlag 0x118
 
 
 #define NoRescuingFlag 0x120

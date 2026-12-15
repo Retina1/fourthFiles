@@ -1,4 +1,18 @@
 ALIGN 4
+Market10xMenu:
+MenuDefinition(6, 4, 18, 0, 1, Market10xMenuOptions)
+
+ALIGN 4
+Market10xMenuOptions:
+MarketMenuOption(Visit10xMarket1, Visit10xMarket1Desc, 0x1a)
+MarketMenuOption(Visit10xMarket2, Visit10xMarket2Desc, 0x1b)
+MarketMenuOption(Visit10xMarket3, Visit10xMarket3Desc, 0x1c)
+MarketMenuOption(VisitAllMarket1, VisitAllMarket1Desc, 0x0)
+MarketMenuOption(VisitAllMarket2, VisitAllMarket2Desc, 0x0)
+MenuOption(LeaveMarketLabel, LeaveMarketDesc, 0)
+MenuTerminator
+
+ALIGN 4
 Market9xMenu:
 MenuDefinition(6, 4, 18, 0, 1, Market9xMenuOptions)
 

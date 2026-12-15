@@ -151,7 +151,7 @@ POIN PrepShop1
 WORD 0; WORD 0
 
 //clouded
-POIN 0
+POIN PrepShop2
 WORD 0; WORD 0; WORD 0
 
 //ruined

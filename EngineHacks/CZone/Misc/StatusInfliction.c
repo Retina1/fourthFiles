@@ -47,6 +47,13 @@ int GetOffensiveStaffAccuracy(struct Unit* actor, struct Unit* target) {
 			accuracy = accuracy + 25;
 	}
 	
+	if (UNIT_HAS_SKILL(actor,BOT,skill_131)){
+		struct DebuffEntry* entry = GetUnitBuffsDebuffs(target);
+		if (entry->debuff1) {
+			accuracy = 100;
+		}
+	}
+	
 	if (accuracy < 5){
 		accuracy = 5;
 	}

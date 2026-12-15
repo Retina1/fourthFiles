@@ -139,7 +139,7 @@ static int GamblingDraw(MenuProc* menu, MenuItemProc* command) {
 		PutDrawText(&texts[9], TILEMAP_LOCATED(gBG0TilemapBuffer, 9, 2),TEXT_COLOR_SYSTEM_WHITE, 0, 0, "Leave");
 	}
 	else if	((proc->keepGambling == 1) && (proc->gameWon == 0)) {
-	PutDrawText(&texts[9], TILEMAP_LOCATED(gBG0TilemapBuffer, 9, 2),TEXT_COLOR_SYSTEM_WHITE, 0, 0, "Gamble!");
+	PutDrawText(&texts[9], TILEMAP_LOCATED(gBG0TilemapBuffer, 9, 2),TEXT_COLOR_SYSTEM_WHITE, 0, 0, "Game!");
 	}
 	else {
 	PutDrawText(&texts[9], TILEMAP_LOCATED(gBG0TilemapBuffer, 9, 2),TEXT_COLOR_SYSTEM_WHITE, 0, 0, "Cash Out");

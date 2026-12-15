@@ -137,7 +137,7 @@ void ApplyBothSidesSkills(struct BattleUnit* attacker, struct BattleUnit* defend
 	BothSidesSkyKnightPassiveSkills(attacker, defender);
 	BothSidesScaleKnightPassiveSkills(attacker, defender);
 	BothSidesApothecaryPassiveSkills(attacker, defender);
-	//BothSidesEncirclerPassiveSkills(attacker, defender);
+	BothSidesEncirclerPassiveSkills(attacker, defender);
 	//BothSidesCallerPassiveSkills(attacker, defender);
 	//BothSidesNoblePassiveSkills(attacker, defender);
 	//BothSidesDuelistPassiveSkills(attacker, defender);
@@ -304,6 +304,7 @@ long long ClassSkillDefsBoost(int stat, struct Unit* unit) {
 	stat = ApplyMyrmidonClearStance(stat,unit);
 	stat = ApplySkyKnightSkySquadronDefense(stat,unit);
 	stat = ApplyPoetCrescendo(stat,unit);
+	stat = ApplyEncirclerFocusedDefense(stat,unit);
 	stat = ApplyDefBuff(stat,unit);
 	
 	//picnic
@@ -449,6 +450,10 @@ long long ClassSkillMovBoost(int stat, struct Unit* unit) {
 	stat = ApplyDuelistFleetfoot(stat,unit);
 	stat = ApplyPoetCrescendoMov(stat,unit);
 	stat = ApplyMovBuff(stat,unit);
+	//arc
+	if (unit->pClassData->skillID == ARC) {
+		stat = ApplyArcanistMovement(stat,unit);
+	}
 	//mul
 	stat = ApplyDuelistGaleDuelistMovement(stat,unit);
 	stat = ApplyLegBind(stat,unit);

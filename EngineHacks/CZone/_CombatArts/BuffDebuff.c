@@ -166,6 +166,25 @@ void MakeTargetListForMercysWings(struct Unit* unit) {
     ForEachUnitInRange(MercysWingsTargetList);
     return;
 }
+void FuryHerbTargetList(struct Unit* unit) {
+
+    AddTarget(unit->xPos, unit->yPos, unit->index, 0);
+
+    return;
+}
+void MakeTargetListForFuryHerb(struct Unit* unit) {
+    int x = unit->xPos;
+    int y = unit->yPos;
+    gSubjectUnit = unit;
+    InitTargets(x, y);
+    BmMapFill(gBmMapRange, 0);
+
+    MapAddInRange(x, y, 5, 1);
+    MapAddInRange(x, y, 0, (-1));
+
+    ForEachUnitInRange(FuryHerbTargetList);
+    return;
+}
 
 int BuffDebuffEffect(struct MenuProc* menu) {
 	if (CombatArtList[GetActiveArt(gActiveUnit)].isMagic == 2) {
@@ -176,6 +195,9 @@ int BuffDebuffEffect(struct MenuProc* menu) {
 	}
 	else if (CombatArtList[GetActiveArt(gActiveUnit)].isMagic == 4) {
 		MakeTargetListForMercysWings(gActiveUnit); 
+	}
+	else if (CombatArtList[GetActiveArt(gActiveUnit)].isMagic == 5) {
+		MakeTargetListForFuryHerb(gActiveUnit); 
 	}
 	else {
 		MakeTargetListForBuff5Rng(gActiveUnit); 

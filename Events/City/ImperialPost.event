@@ -15,6 +15,10 @@ ImperialPostUnitsC9:
 UNIT NPCFourth 0x0 0x0 Level(17,NPC,0) [5,5] 0x0 0x0 0x0 0x0 [Dominance] NeverMoveAI
 UNIT Kryst 0x0 0x0 Level(1,Ally,0) [16,8] 0x0 0x0 0x0 0x0 [0x0] NeverMoveAI
 UNIT
+ImperialPostUnitsC10:
+//marketplpace npc, generics
+UNIT NPCFourth 0x0 0x0 Level(17,NPC,0) [5,5] 0x0 0x0 0x0 0x0 [Dominance] NeverMoveAI
+UNIT
 
 //MESSAGE Events end at offset CURRENTOFFSET
 
@@ -24,7 +28,7 @@ ShadyRowMoveToImperialPost:
 SwapToMap(ImperialPost,1,5)
 CALL LoadImperialPostSigils
 //4th is C5
-LoadUnitsByVisit(DummyUnits,DummyUnits,DummyUnits,ImperialPostUnitsC5,ImperialPostUnitsC8,ImperialPostUnitsC9,0,0,0,0,0,0,0,0)
+LoadUnitsByVisit(DummyUnits,DummyUnits,DummyUnits,ImperialPostUnitsC5,ImperialPostUnitsC8,ImperialPostUnitsC9,ImperialPostUnitsC10,0,0,0,0,0,0,0)
 FADU 10
 EndEvent
 

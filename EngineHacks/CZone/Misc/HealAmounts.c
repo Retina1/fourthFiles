@@ -192,6 +192,15 @@ void ExecStandardHeal(ProcPtr proc) {
 	if (UNIT_HAS_SKILL(GetUnit(gActionData.subjectIndex),MED,skill_131)){
 		UnitApplyBuff(GetUnit(gActionData.targetIndex),BUFF_PANACAEA);
 	}
+	else if (UNIT_HAS_SKILL(GetUnit(gActionData.subjectIndex),BOT,skill_333)){
+		UnitApplyBuff(GetUnit(gActionData.targetIndex),BUFF_HERBBOOST3);
+	}
+	else if (UNIT_HAS_SKILL(GetUnit(gActionData.subjectIndex),BOT,skill_332)){
+		UnitApplyBuff(GetUnit(gActionData.targetIndex),BUFF_HERBBOOST2);
+	}
+	else if (UNIT_HAS_SKILL(GetUnit(gActionData.subjectIndex),BOT,skill_331)){
+		UnitApplyBuff(GetUnit(gActionData.targetIndex),BUFF_HERBBOOST1);
+	}
 
     AddUnitHp(GetUnit(gActionData.targetIndex), amount);
 
@@ -245,6 +254,21 @@ void ExecFortify(ProcPtr proc) {
 	if (UNIT_HAS_SKILL(GetUnit(gActionData.subjectIndex),MED,skill_131)){
 		for (i = 0; i < targetCount; i++) {
 			UnitApplyBuff(GetUnit(GetTarget(i)->uid),BUFF_PANACAEA);
+		}
+    }
+	else if (UNIT_HAS_SKILL(GetUnit(gActionData.subjectIndex),BOT,skill_333)){
+		for (i = 0; i < targetCount; i++) {
+			UnitApplyBuff(GetUnit(GetTarget(i)->uid),BUFF_HERBBOOST3);
+		}
+    }
+	else if (UNIT_HAS_SKILL(GetUnit(gActionData.subjectIndex),BOT,skill_332)){
+		for (i = 0; i < targetCount; i++) {
+			UnitApplyBuff(GetUnit(GetTarget(i)->uid),BUFF_HERBBOOST2);
+		}
+    }
+	else if (UNIT_HAS_SKILL(GetUnit(gActionData.subjectIndex),BOT,skill_331)){
+		for (i = 0; i < targetCount; i++) {
+			UnitApplyBuff(GetUnit(GetTarget(i)->uid),BUFF_HERBBOOST1);
 		}
     }
 	

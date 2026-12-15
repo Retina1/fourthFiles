@@ -396,6 +396,13 @@ void SetPidDefeatedFlag(u8 pid, int flag) {
 			}
 		}
 	}
+	
+	for (int j = 0; j < 0x40; j++) {
+		struct Unit* squadronReset = gUnitLookup[j];
+		if (UNIT_CATTRIBUTES(squadronReset) & (CA_WYVERN|CA_PEGASUS)){
+			squadronReset->supportBits = 0;
+		}
+	}
 
     if ((GetBattleMapKind() == BATTLEMAP_KIND_STORY) || (chapterData = GetROMChapterStruct(gPlaySt.chapterIndex), pid != chapterData->protectCharacterIndex) || flag != 0x65) {
         SetFlag(flag);

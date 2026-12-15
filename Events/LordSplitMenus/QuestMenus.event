@@ -1,4 +1,14 @@
 ALIGN 4
+Quests10xMenu:
+MenuDefinition(6, 8, 18, 0, 1, Quests10xMenuOptions)
+
+ALIGN 4
+Quests10xMenuOptions:
+QuestMenuOption(Quest1_10x, Quest1_10x_Desc, Quest1_10x_Flag)
+MenuOption(NoQuestLabel, NoQuestDesc, 0)
+MenuTerminator
+
+ALIGN 4
 Quests9xMenu:
 MenuDefinition(6, 7, 18, 0, 1, Quests9xMenuOptions)
 

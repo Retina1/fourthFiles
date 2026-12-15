@@ -372,10 +372,10 @@ Well, this might hurt.[A][X]
 ##C6HitchcockDeath
 [MidLeft][Hitchcock]
 Do you know what you're[N]
-doing[...] Asketans[...]?[AN]
+doing, Asketans[...]?[AN]
 This[...] This won't go[N]
 unanswered, scoundrels[...][AN][EyesClose]
-Belvarus will see[...] justice[N]
+Belvarus will see justice[N]
 done[...] for this[...][A][X]
 
 //ending 1 - regrets, onward to the mines anyway

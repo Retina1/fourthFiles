@@ -134,10 +134,10 @@ FADU 10
 STAL 30
 FlashCursor(Weber,60)
 MUSC Song_FlyingBattle
-Text(FillerDialogue)
+Text(City10_PrePreps)
 FADI 10
 LOMA HirschringSquare
 CLEA 0; CLEE 0; CLEN 0
 MUSC Song_OohWilfre
-CleanTextNoMap(0x0, FillerDialogue)
+CleanTextNoMap(0x0, City10_PrePreps2)
 ENDA

@@ -950,8 +950,8 @@ when ending turn on Turns 1-3.[X]
 Harsh Herbs: Boosts Atk[N]
 against debuffed foes.[X]
 ##
-Potent Herbs: Boosts duration of[N]
-unit's inflicted statuses.[X]
+Potent Herbs: Unit's statuses[N]
+always succeed on debuffed foes.[X]
 ##
 Maximize Potential: Doubles boosts[N]
 from passive stat-up skills.[X]
@@ -981,7 +981,7 @@ Fury Herb: Berserk a unit to[N]
 massively buff their Atk.[X]
 ##
 Corrosive Herb: A poisonous[N]
-herb that debuffs all stats.[X]
+strike that debuffs all stats.[X]
 ##
 Trapped Herb: An explosive[N]
 herb that traps an area.[X]
@@ -1034,7 +1034,7 @@ Mighty Burst: Dismiss Circle to[N]
 prepare a mighty strike.[X]
 ##
 Cataclysm Burst: Dismiss Circle to[N]
-apply its effect to whole map.[X]
+apply its effect to greater range.[X]
 
 //cal
 ##MSS_CallSpirit

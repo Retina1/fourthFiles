@@ -1,29 +1,29 @@
 	.include "MPlayDef.s"
 
-	.equ	song09_grp, voicegroup000
-	.equ	song09_pri, 0
-	.equ	song09_rev, 0
-	.equ	song09_mvl, 127
-	.equ	song09_key, 0
-	.equ	song09_tbs, 1
-	.equ	song09_exg, 0
-	.equ	song09_cmp, 1
+	.equ	TheirOwnBrandOfJustice_grp, voicegroup000
+	.equ	TheirOwnBrandOfJustice_pri, 0
+	.equ	TheirOwnBrandOfJustice_rev, 0
+	.equ	TheirOwnBrandOfJustice_mvl, 127
+	.equ	TheirOwnBrandOfJustice_key, 0
+	.equ	TheirOwnBrandOfJustice_tbs, 1
+	.equ	TheirOwnBrandOfJustice_exg, 0
+	.equ	TheirOwnBrandOfJustice_cmp, 1
 
 	.section .rodata
-	.global	song09
+	.global	TheirOwnBrandOfJustice
 	.align	2
 
 
 @**************** Track 1 (Midi-Chn.0) ****************@
 
-song09_001:
+TheirOwnBrandOfJustice_001:
 @  #01 @000   ----------------------------------------
- .byte   KEYSH , song09_key+0
+ .byte   KEYSH , TheirOwnBrandOfJustice_key+0
 Label_FF76BE:
- .byte   TEMPO , 180*song09_tbs/2
+ .byte   TEMPO , 180*TheirOwnBrandOfJustice_tbs/2
  .byte   VOICE , 19
  .byte   PAN , c_v-64
- .byte   VOL , 19*song09_mvl/mxv
+ .byte   VOL , 19*TheirOwnBrandOfJustice_mvl/mxv
  .byte   N66 ,An4 ,v080
  .byte   W72
  .byte   N03
@@ -734,12 +734,12 @@ Label_FF7832:
 
 @**************** Track 2 (Midi-Chn.1) ****************@
 
-song09_002:
+TheirOwnBrandOfJustice_002:
 @  #02 @000   ----------------------------------------
- .byte   KEYSH , song09_key+0
+ .byte   KEYSH , TheirOwnBrandOfJustice_key+0
 Label_FF6AD2:
  .byte   VOICE , 109
- .byte   VOL , 33*song09_mvl/mxv
+ .byte   VOL , 33*TheirOwnBrandOfJustice_mvl/mxv
  .byte   PAN , c_v+62
  .byte   W96
 @  #02 @001   ----------------------------------------
@@ -1647,12 +1647,12 @@ Label_FF6D67:
 
 @**************** Track 3 (Midi-Chn.2) ****************@
 
-song09_003:
+TheirOwnBrandOfJustice_003:
 @  #03 @000   ----------------------------------------
- .byte   KEYSH , song09_key+0
+ .byte   KEYSH , TheirOwnBrandOfJustice_key+0
 Label_FF71AA:
  .byte   VOICE , 19
- .byte   VOL , 39*song09_mvl/mxv
+ .byte   VOL , 39*TheirOwnBrandOfJustice_mvl/mxv
  .byte   PAN , c_v+62
  .byte   TIE ,Dn1 ,v080
  .byte   TIE ,Dn3
@@ -2095,12 +2095,12 @@ Label_FF72C9:
 
 @**************** Track 4 (Midi-Chn.3) ****************@
 
-song09_004:
+TheirOwnBrandOfJustice_004:
 @  #04 @000   ----------------------------------------
- .byte   KEYSH , song09_key+0
+ .byte   KEYSH , TheirOwnBrandOfJustice_key+0
 Label_011FA892:
  .byte   VOICE , 30
- .byte   VOL , 49*song09_mvl/mxv
+ .byte   VOL , 49*TheirOwnBrandOfJustice_mvl/mxv
  .byte   PAN , c_v+0
  .byte   N07 ,Dn4 ,v092
  .byte   W08
@@ -3187,13 +3187,13 @@ Label_011FABE6:
 
 @**************** Track 5 (Midi-Chn.4) ****************@
 
-song09_005:
+TheirOwnBrandOfJustice_005:
 @  #05 @000   ----------------------------------------
- .byte   KEYSH , song09_key+0
+ .byte   KEYSH , TheirOwnBrandOfJustice_key+0
 Label_FF6336:
  .byte   VOICE , 100
  .byte   PAN , c_v+0
- .byte   VOL , 44*song09_mvl/mxv
+ .byte   VOL , 44*TheirOwnBrandOfJustice_mvl/mxv
  .byte   PAN , c_v+62
  .byte   W96
 @  #05 @001   ----------------------------------------
@@ -4154,12 +4154,12 @@ Label_FF654C:
 
 @**************** Track 6 (Midi-Chn.5) ****************@
 
-song09_006:
+TheirOwnBrandOfJustice_006:
 @  #06 @000   ----------------------------------------
- .byte   KEYSH , song09_key+0
+ .byte   KEYSH , TheirOwnBrandOfJustice_key+0
 Label_011FAD3A:
  .byte   VOICE , 30
- .byte   VOL , 44*song09_mvl/mxv
+ .byte   VOL , 44*TheirOwnBrandOfJustice_mvl/mxv
  .byte   PAN , c_v+0
  .byte   BEND , c_v+1
  .byte   W09
@@ -5051,12 +5051,12 @@ Label_011FB04D:
 
 @**************** Track 7 (Midi-Chn.6) ****************@
 
-song09_007:
+TheirOwnBrandOfJustice_007:
 @  #07 @000   ----------------------------------------
- .byte   KEYSH , song09_key+0
+ .byte   KEYSH , TheirOwnBrandOfJustice_key+0
 Label_011FB102:
  .byte   VOICE , 85
- .byte   VOL , 37*song09_mvl/mxv
+ .byte   VOL , 37*TheirOwnBrandOfJustice_mvl/mxv
  .byte   PAN , c_v+0
  .byte   TIE ,Fn3 ,v104
  .byte   N92 ,An3
@@ -5643,12 +5643,12 @@ Label_011FB335:
 
 @**************** Track 8 (Midi-Chn.7) ****************@
 
-song09_008:
+TheirOwnBrandOfJustice_008:
 @  #08 @000   ----------------------------------------
- .byte   KEYSH , song09_key+0
+ .byte   KEYSH , TheirOwnBrandOfJustice_key+0
 Label_011FB3E2:
  .byte   VOICE , 28
- .byte   VOL , 56*song09_mvl/mxv
+ .byte   VOL , 56*TheirOwnBrandOfJustice_mvl/mxv
  .byte   PAN , c_v+0
  .byte   N78 ,Dn1 ,v084
  .byte   W80
@@ -6534,13 +6534,13 @@ Label_011FB7AB:
 
 @**************** Track 9 (Midi-Chn.8) ****************@
 
-song09_009:
+TheirOwnBrandOfJustice_009:
 @  #09 @000   ----------------------------------------
- .byte   KEYSH , song09_key+0
+ .byte   KEYSH , TheirOwnBrandOfJustice_key+0
 Label_FF73A6:
  .byte   VOICE , 20
  .byte   PAN , c_v-64
- .byte   VOL , 39*song09_mvl/mxv
+ .byte   VOL , 39*TheirOwnBrandOfJustice_mvl/mxv
  .byte   W96
 @  #09 @001   ----------------------------------------
  .byte   W96
@@ -6881,13 +6881,13 @@ Label_FF742F:
 
 @**************** Track 10 (Midi-Chn.9) ****************@
 
-song09_010:
+TheirOwnBrandOfJustice_010:
 @  #10 @000   ----------------------------------------
- .byte   KEYSH , song09_key+0
+ .byte   KEYSH , TheirOwnBrandOfJustice_key+0
 Label_011FB7D2:
  .byte   VOICE , 124
  .byte   PAN , c_v+0
- .byte   VOL , 56*song09_mvl/mxv
+ .byte   VOL , 56*TheirOwnBrandOfJustice_mvl/mxv
  .byte   PAN , c_v+0
  .byte   N02 ,Cn1 ,v120
  .byte   N92 ,Fn2 ,v127
@@ -8153,23 +8153,23 @@ Label_011FBF00:
 @******************************************************@
 	.align	2
 
-song09:
+TheirOwnBrandOfJustice:
 	.byte	10	@ NumTrks
 	.byte	0	@ NumBlks
-	.byte	song09_pri	@ Priority
-	.byte	song09_rev	@ Reverb.
+	.byte	TheirOwnBrandOfJustice_pri	@ Priority
+	.byte	TheirOwnBrandOfJustice_rev	@ Reverb.
     
-	.word	song09_grp
+	.word	TheirOwnBrandOfJustice_grp
     
-	.word	song09_001
-	.word	song09_002
-	.word	song09_003
-	.word	song09_004
-	.word	song09_005
-	.word	song09_006
-	.word	song09_007
-	.word	song09_008
-	.word	song09_009
-	.word	song09_010
+	.word	TheirOwnBrandOfJustice_001
+	.word	TheirOwnBrandOfJustice_002
+	.word	TheirOwnBrandOfJustice_003
+	.word	TheirOwnBrandOfJustice_004
+	.word	TheirOwnBrandOfJustice_005
+	.word	TheirOwnBrandOfJustice_006
+	.word	TheirOwnBrandOfJustice_007
+	.word	TheirOwnBrandOfJustice_008
+	.word	TheirOwnBrandOfJustice_009
+	.word	TheirOwnBrandOfJustice_010
 
 	.end

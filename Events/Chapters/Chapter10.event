@@ -79,10 +79,10 @@ UNIT MilitaryGeneric Swordfighter 0x0 Level(12,Enemy,1) [0,5] 0x0 0x0 0x0 0x0 [M
 UNIT MilitaryGeneric Swordfighter 0x0 Level(12,Enemy,1) [0,6] 0x0 0x0 0x0 0x0 [Claymore] ChaseOnceApproachedAI
 UNIT MilitaryGeneric Swordfighter 0x0 Level(12,Enemy,1) [17,5] 0x0 0x0 0x0 0x0 [Bluntblade] ChaseOnceApproachedAI
 UNIT MilitaryGeneric Swordfighter 0x0 Level(12,Enemy,1) [17,6] 0x0 0x0 0x0 0x0 [Claymore] ChaseOnceApproachedAI
-UNIT MilitaryGeneric SkyKnight 0x0 Level(12,Enemy,1) [6,5] 0x0 0x0 0x0 0x0 [HandSpear,SappingAura] DelayedAI
+UNIT MilitaryGeneric SkyKnight 0x0 Level(12,Enemy,1) [6,5] 0x0 0x0 0x0 0x0 [HandSpear,SluggishAura] DelayedAI
 //UNIT MilitaryGeneric SkyKnight 0x0 Level(12,Enemy,1) [7,5] 0x0 0x0 0x0 0x0 [Shieldlance] ChaseOnceApproachedAI
 //UNIT MilitaryGeneric SkyKnight 0x0 Level(12,Enemy,1) [11,5] 0x0 0x0 0x0 0x0 [Shieldlance] ChaseOnceApproachedAI
-UNIT MilitaryGeneric SkyKnight 0x0 Level(12,Enemy,1) [12,5] 0x0 0x0 0x0 0x0 [HandSpear,SappingAura] DelayedAI
+UNIT MilitaryGeneric SkyKnight 0x0 Level(12,Enemy,1) [12,5] 0x0 0x0 0x0 0x0 [HandSpear,SluggishAura] DelayedAI
 
 UNIT MilitaryGeneric Rider 0x0 Level(12,Enemy,1) [4,15] 0x0 0x0 0x0 0x0 [Partizan] NoAI
 UNIT MilitaryGeneric Strider 0x0 Level(12,Enemy,1) [5,15] 0x0 0x0 0x0 0x0 [Pike] NoAI
@@ -137,7 +137,7 @@ UNIT Natsuki Myrmidon 0x0 Level(9,Enemy,0) [17,0] 0x0 0x0 0x0 0x0 [Scramasax,Sou
 UNIT
 
 GalvinJoin:
-UNIT Galvin 0x0 0x1 Level(18,Ally,0) [0,0] 0x0 0x0 0x0 0x0 [Warbow,Sureshot,Elixir] NoAI
+UNIT Galvin 0x0 0x1 Level(18,Ally,0) [0,0] 0x0 0x0 0x0 0x0 [Warbow,Sureshot,BlankCog,Elixir] NoAI
 UNIT
 
 Turn5SpawnsLeft:
@@ -248,6 +248,7 @@ MOVE 10 Angelica [10,0]
 ENUN
 SilentKillUnit(Iseau)
 SilentKillUnit(Angelica)
+SystemText(C10SystemText)
 EndEvent
 
 Sidespawns:

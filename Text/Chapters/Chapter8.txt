@@ -478,14 +478,14 @@ for mercy, harlot.[A][X]
 
 ##BenthusDeath
 [MidLeft][Benthus]
-I will[...] not die[...][N]
+I will not die[...][N]
 like a dog[...][AN][EyesClose]
-I will not[...] be made[...][N]
+I will not be made[N]
 the villain[...][AN]
-It was[...] simply what[...][N]
+It was[...] simply what[N]
 I had to do[...][AN]
 Hedge was[...] mine[...][N]
-Hedge[...] is[...] mine[...][A][X]
+Hedge[...] is mine[...][A][X]
 
 ##BenthusHeadBoundDeath
 [MidLeft][Benthus]

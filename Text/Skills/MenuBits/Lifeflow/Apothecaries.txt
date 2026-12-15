@@ -1,0 +1,54 @@
+##UM_SluggishHerb
+ Sluggish Herb[X]
+##UM_SluggishHerbDesc
+An herb of slowness.[N]
+Cost: 1 Durability.[X]
+##UM_FragileHerb
+ Fragile Herb[X]
+##UM_FragileHerbDesc
+An herb of brittleness.[N]
+Cost: 1 Durability.[X]
+##UM_KnockoutHerb
+ Knockout Hrb.[X]
+##UM_KnockoutHerbDesc
+An herb of slumber.[N]
+Cost: 3 Durability.[X]
+
+##UM_HealingHerb
+ Healing Herb[X]
+##UM_HealingHerbDesc
+A basic herb of healing.[N]
+Cost: 1 Durability.[X]
+##UM_RefreshingHerb
+ Refresh. Herb[X]
+##UM_RefreshingHerbDesc
+An ailment-curing herb.[N]
+Cost: 2 Durability.[X]
+
+##UM_SmokeBomb
+ Smoke Bomb[X]
+##UM_SmokeBombDesc
+A blinding explosion.[N]
+Cost: 5 Durability.[X]
+##UM_FuryHerb
+ Fury Herb[X]
+##UM_FuryHerbDesc
+Enrage and empower.[N]
+Cost: 7 Durability.[X]
+
+
+##UM_CorrosiveHerb
+ Corrosive H.[X]
+##UM_CorrosiveHerbDesc
+A deadly and toxic herb.[N]
+Cost: 6 Durability.[X]
+##UM_TrappedHerb
+ Trapped Herb[X]
+##UM_TrappedHerbDesc
+An explosive herb.[N]
+Cost: 3 Durability.[X]
+##UM_MiracleHerb
+ Miracle Herb[X]
+##UM_MiracleHerbDesc
+An herb of true chaos.[N]
+Cost: 13 Durability.[X]

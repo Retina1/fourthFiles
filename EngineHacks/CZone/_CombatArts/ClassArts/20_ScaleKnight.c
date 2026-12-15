@@ -59,7 +59,7 @@ void DevourPostbattle(struct Unit* actor, struct Unit* target){
 
 //Firebreathing
 u8 FirebreathingArtUsability(struct Unit* unit, u16 artID){
-	if (UNIT_HAS_SKILL(unit,SCM,skill_511)){
+	if (UNIT_HAS_SKILL(unit,SCM,skill_521)){
 		int maxRange = 3;
 		if (UNIT_HAS_SKILL(unit,SCM,skill_525)){
 			maxRange = 5;

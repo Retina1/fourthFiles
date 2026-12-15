@@ -343,6 +343,15 @@ The Skyshroud Division has[N]
 been unlocked for recruitment![AN]
 Head over to the Guildhall[N]
 to check them out.[A][X]
+##UnlockLifeflowClassesSys
+The Lifeflow League has been[N]
+unlocked for recruitment![AN]
+Head over to the Guildhall[N]
+to check them out.[AN]
+Also, check out the Guide for some[N]
+details on Encirclers and Callers.[AN]
+They have a few unique mechanics[N]
+worth further explanation.[A][X]
 
 ##TownTutorial
 Welcome to Hirschring! Here, you can[N]
@@ -525,3 +534,42 @@ up the eventing. Tell me![A][X]
 [MidLeft][Nathan][MidRight][Bobby]
 Nothin' for you today.[N]
 Take a load off, Nathan.[A][X]
+
+##TradeDollMaybe
+[MidLeft][Johanna][MidRight][Nathan][MidLeft]
+Oh! Mister! That bigle[N]
+doll you've got[...][AN]
+It's the cutest I've ever[N]
+seen! Can[...] Can I[...][AN]
+May I please trade you[N]
+for it, mister?[AN]
+I've got a doll of my own[N]
+that I think you'll love![A][X]
+
+##GiveUpYourDoll
+Trade your Cute Doll[N]
+for Johanna's doll?[N]
+[No][X]
+
+##TradeDollYes
+[MidLeft][Johanna][MidRight][Nathan]
+Sure thing, Johanna.[AN][MidLeft]
+Thank you, mister![AN]
+[...]Wow, he's the squishiest[N]
+doll I've ever had![AN]
+I love him so much![AN]
+[...]Oh! Here, mister![N]
+As I promised you![AN]
+One not as adorable but[N]
+still adorable doll![AN]
+I hope you love her as[N]
+much as I love Mr. Bigle![A][X]
+
+##TradeDollNo
+[MidLeft][Johanna][MidRight][Nathan]
+It's[...] special, to me.[AN]
+I don't think I want[N]
+to trade. I'm sorry.[AN][MidLeft]
+It's alright. I understand,[N]
+mister.[A] If you ever change[N]
+your mind, please let me know![A][X]

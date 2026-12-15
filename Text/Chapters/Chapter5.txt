@@ -138,8 +138,8 @@ monsters say it?[AN]
 deserved end.[A][X]
 ##C5SaewynnDefeat
 [MidLeft][BossSaewynn]
-I[...] I don't[...] want[...][N]
-I have to[...] escape[...][A][X]
+I[...] I don't want[...][N]
+I have to escape[...][A][X]
 
 
 ##Chapter5_Opening_1

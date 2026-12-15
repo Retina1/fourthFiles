@@ -13,6 +13,7 @@ extern u16 GenericMoneyEvent;
 extern u16 GenericAutomatonEvent;
 extern u16 GenericAOEEvent;
 extern u16 SuicideWordEvent;
+extern u16 ForagerEvent;
 
 extern void BeginBattleAnimations();
 extern void BattleInitItemEffect(Unit*, int);
@@ -53,6 +54,7 @@ void ForEachUnitInRangeStatus(void(*func)(struct Unit* unit, int targetStatus), 
 #include "BattleStats.c"
 #include "BattleProc.c"
 #include "BetweenTurns/BetweenTurnEffects.c"
+#include "BetweenTurns/Circles.c"
 #include "Misc/ExpCalcs.c"
 #include "Misc/NewAutoLeveling.c"
 #include "Misc/HealAmounts.c"

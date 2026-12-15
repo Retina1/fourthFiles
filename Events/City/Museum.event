@@ -29,6 +29,13 @@ UNIT Cleone 0x0 0x0 Level(1,Ally,0) [2,11] 0x0 0x0 0x0 0x0 [0x0] NeverMoveAI
 UNIT Fourfinger 0x0 0x0 Level(1,NPC,0) [10,8] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
 UNIT
 
+MuseumUnitsC10:
+UNIT Claire 0x0 0x0 Level(17,NPC,0) [5,8] 0x0 0x0 0x0 0x0 [LuckStaff] NeverMoveAI
+UNIT Kryst 0x0 0x0 Level(1,Ally,0) [8,12] 0x0 0x0 0x0 0x0 [0x0] NeverMoveAI
+UNIT Demico 0x0 0x0 Level(3,NPC,0) [2,3] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
+UNIT Roslin 0x0 0x0 Level(3,NPC,0) [2,4] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
+UNIT
+
 
 UNIT
 
@@ -39,7 +46,7 @@ NorthernPassMoveToMuseum:
 SwapToMap(Museum,6,16)
 CALL LoadMuseumSigils
 MUSC Song_WhyLove
-LoadUnitsByVisit(DummyUnits,MuseumUnitsC3,MuseumUnitsS1,MuseumUnitsC5,MuseumUnitsC8,MuseumUnitsC9,0,0,0,0,0,0,0,0)
+LoadUnitsByVisit(DummyUnits,MuseumUnitsC3,MuseumUnitsS1,MuseumUnitsC5,MuseumUnitsC8,MuseumUnitsC9,MuseumUnitsC10,0,0,0,0,0,0,0)
 FADU 10
 CALL Quest1_3x_Event
 EndEvent
@@ -68,7 +75,7 @@ MuseumEventBegin:
 EVBIT_MODIFY 3
 CHECK_EVENTID 0x1d
 BNE 0x1 0xc 0x0
-RunTextByVisit(0,City03_Claire,CityS1_Claire,City05_Claire,City08_Claire,City09_Claire,0,0,0,0,0,0,0,0)
+RunTextByVisit(0,City03_Claire,CityS1_Claire,City05_Claire,City08_Claire,City09_Claire,City10_Claire,0,0,0,0,0,0,0)
 ENUT 0x1d
 LABEL 0x1
 //what does the museum even do

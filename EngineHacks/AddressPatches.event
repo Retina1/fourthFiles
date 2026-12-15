@@ -458,12 +458,12 @@ ORG 0x15520
 BYTE 0 //0 = always false
 POP
 
-//mine damage
+//mine damage - 30
 PUSH
 ORG 0x375A4
-BYTE 20
+BYTE 30
 ORG 0x3758E
-BYTE 20
+BYTE 30
 POP
 
 //berserk animations - now, curse only allows map anims

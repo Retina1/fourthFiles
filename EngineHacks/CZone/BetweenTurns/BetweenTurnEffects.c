@@ -35,7 +35,7 @@ void TickUnitStateTimer(struct Unit* unit) {
 		}
 	}
 }
-
+void ApplyCircleEffects(struct Unit* actor);
 void TickActiveFactionTurn(void) {
     int i;
 
@@ -78,6 +78,7 @@ void TickActiveFactionTurn(void) {
 		
 		ApplyNobleBoonfulPresence(unit);
 		ApplyPanacaeaBuffEffect(unit);
+		
 		TickUnitBuffTimer(unit);
 		TickUnitStateTimer(unit);
 
@@ -136,5 +137,9 @@ void TickActiveFactionTurn(void) {
             continue;
 		
 		ApplySwordfighterNaturalLeader(unit);
+		
+		if (unit->pClassData->skillID == ARC) {
+			ApplyCircleEffects(unit);
+		}
     }
 }

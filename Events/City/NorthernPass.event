@@ -52,6 +52,20 @@ UNIT MilitaryGeneric Knight 0x0 Level(14,NPC,1) [3,9] 0x0 0x0 0x0 0x0 [Vulnerary
 UNIT Gore 0x0 0x0 Level(1,Ally,0) [11,7] 0x0 0x0 0x0 0x0 [0x0] NoAI
 UNIT
 
+NorthernPassUnitsC10:
+//marketplpace npc, generics
+UNIT Monk Priest 0x0 Level(1,NPC,0) [9,10] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
+UNIT MilitaryGeneric Necromancer 0x0 Level(21,NPC,1) [9,12] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
+UNIT MilitaryGeneric Necromancer 0x0 Level(21,NPC,1) [12,11] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
+UNIT MilitaryGeneric Necromancer 0x0 Level(21,NPC,1) [11,13] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
+UNIT MilitaryGeneric Gladiator 0x0 Level(21,NPC,1) [2,10] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
+UNIT
+
+NorthernPassLifeflowUnlocker:
+UNIT TheUnexpected 0x0 0x0 Level(15,NPC,0) [11,10] 0x0 0x0 0x0 0x0 [0x0] NoAI
+UNIT
+
+
 //MESSAGE Events end at offset CURRENTOFFSET
 
 ALIGN 4
@@ -59,7 +73,7 @@ ALIGN 4
 MarketLoopBegin:
 EVBIT_MODIFY 3
 Text(MarketIntro)
-RunEventByVisit(DummyEvent,Chapter3Market,ChapterS1Market,Chapter5Market,Chapter8Market,Chapter9Market,0,0,0,0,0,0,0,0)
+RunEventByVisit(DummyEvent,Chapter3Market,ChapterS1Market,Chapter5Market,Chapter8Market,Chapter9Market,Chapter10Market,0,0,0,0,0,0,0)
 Text(MarketEnd)
 ENUF LocationFlagNorthernPass
 EndEvent
@@ -75,6 +89,38 @@ EndEvent
 #define MarketHandler(item,uses,cost,choice,flag) "SVAL 0x1 choice; BNE choice 0xC 0x1; CHECK_MONEY; SVAL 0x1 cost; BLT 0x10 0xc 0x1; SetGtoMoney; Text(PurchaseConfirm); IfNoSelectedGoto(0x20); SVAL 0x3 cost; TAKEMONEY; GiveItemWithDurability(item,uses,Nathan); ENUT flag; COUNTER_SET 1 0; GOTO 0x20; LABEL choice"
 #define BrokeHander "LABEL 0x10; SetGtoMoney; Text(NotEnoughMoney); GOTO 0x20; LABEL 0x30"
 
+
+Chapter10Market:
+LABEL 0x20
+COUNTER_CHECK 1
+SVAL 1 5
+BNE 0x600 0xc 0x1
+CALL UnlockBlackMarketEvent
+LABEL 0x600
+SetGtoMoney
+CallMenu(Market10xMenu)
+MarketHandler(InedibleLeaf,40,1150,0,0x1a)
+MarketHandler(Type0,800,1,0x1b)
+MarketHandler(Brightsword,720,2,0x1c)
+LeafHandler(3)
+FictionHandler(4)
+GOTO 0x30
+BrokeHander
+CHECK_EVENTID LifeflowUnlockedFlag
+BNE 0x67 0xc 0x0
+CHECK_EVENTID 0x1a
+BEQ 0x67 0xc 0x0
+SVAL 0xB 10*0x10000+11; WARP_IN; STAL 20; 
+LOAD1 0x1 NorthernPassLifeflowUnlocker
+ENUN
+STAL 30
+MUSC Song_FaithIsMyPillar
+Text(UnlockLifeflowClasses)
+SystemText(UnlockLifeflowClassesSys)
+ENUT LifeflowUnlockedFlag
+MUSC Song_VastLands
+LABEL 0x67
+ENDA
 
 Chapter9Market:
 LABEL 0x20

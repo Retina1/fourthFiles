@@ -11,7 +11,7 @@ ALIGN 4
 
 
 LoadRiverHirschUnits:
-LoadUnitsByVisit(DummyUnits,DummyUnits,DummyUnits,DummyUnits,DummyUnits,RiverHirschUnitsC9,0,0,0,0,0,0,0,0)
+LoadUnitsByVisit(DummyUnits,DummyUnits,DummyUnits,DummyUnits,DummyUnits,RiverHirschUnitsC9,RiverHirschUnitsC9,0,0,0,0,0,0,0)
 ENDA
 
 LoadRiverHirschSigils:

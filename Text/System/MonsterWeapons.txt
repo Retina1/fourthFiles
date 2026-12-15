@@ -80,6 +80,13 @@ A baneful gas that calcifies flesh.[N]
 Base Petrify Affliction Rate: [_5][_5]%.[N]
 AOE Inf. in 3 Rng of foe on initiation.[X]
 
+##Name_Ecstasaura
+Ecstasaura[X]
+##Desc_Ecstasaura ^
+An alluring aura. After attacking,[N]
+attempts Inf. on foes in 3 tiles.[N]
+Base Berserk Affliction Rate: [_3][_0]%.[X]
+
 ##Name_Voltage
 Voltage[X]
 ##Desc_Voltage ^

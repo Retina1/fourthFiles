@@ -345,7 +345,7 @@ Moonrise[X]
 Level: [_0] (Active)[N]
 Nighttime sharpens.[N]
 Next: [_5] Dur, expends Rune[N]
-debuffs, Inf. self [_1].[_1]x At/Df/[N]
+debuffs, Inf. self [_1].[_1]x At/Pt/[N]
 AS/Ht/Av/Cr/Luc ([_2] turns).[N]
 Req: Magus Rune [_2], Dusk O.[_3][X]
 ## ^

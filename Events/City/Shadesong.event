@@ -25,6 +25,14 @@ UNIT Ludovic 0x0 0x0 Level(2,NPC,0) [8,3] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveA
 UNIT Anna 0x0 0x0 Level(7,NPC,0) [5,2] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
 UNIT
 
+ShadesongUnitsC10:
+UNIT Rat 0x0 0x0 Level(1,Ally,0) [4,11] 0x0 0x0 0x0 0x0 [0x0] NeverMoveAI
+UNIT Cleone 0x0 0x0 Level(1,Ally,0) [2,12] 0x0 0x0 0x0 0x0 [0x0] NeverMoveAI
+UNIT Xavens 0x0 0x0 Level(23,NPC,0) [7,12] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
+UNIT Emblem 0x0 0x0 Level(1,NPC,0) [8,3] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
+UNIT Anna 0x0 0x0 Level(7,NPC,0) [5,2] 0x0 0x0 0x0 0x0 [Vulnerary] NeverMoveAI
+UNIT
+
 //MESSAGE Events end at offset CURRENTOFFSET
 
 ShadyRowMoveToShadesong:
@@ -33,7 +41,7 @@ CALL LoadShadesongSigils
 //eventual song
 MUSC Song_BlueInGreen
 //4th is C5
-LoadUnitsByVisit(DummyUnits,DummyUnits,DummyUnits,ShadesongUnitsC5,ShadesongUnitsC8,ShadesongUnitsC9,0,0,0,0,0,0,0,0)
+LoadUnitsByVisit(DummyUnits,DummyUnits,DummyUnits,ShadesongUnitsC5,ShadesongUnitsC8,ShadesongUnitsC9,ShadesongUnitsC10,0,0,0,0,0,0,0)
 FADU 10
 EndEvent
 

@@ -29,6 +29,8 @@ BossBGMEntry(NPCFourth,Song_Castle)
 BossBGMEntry(Weber,Song_Deicide)
 //personal boss music?
 BossBGMEntry(Rana,Song_EverythingIntoTheDark)
+BossBGMEntry(BossGore,Song_TheirOwnBrandOfJustice)
+BossBGMEntry(BossAstarte,Song_TheirOwnBrandOfJustice)
 //eventing handles this
 //BossBGMEntry(BossGuildmaster,Song_BattleB6)
 BossBGMTerminator

@@ -564,13 +564,28 @@ SongTable(Song_VengeanceForReclamation,VengeanceForReclamation,1)
 SongTable(Song_LivingOnTheEdgeAlt,LivingOnTheEdgeAlt,0)
 #include "songs/LivingOnTheEdgeAlt.event"
 }
+#define Song_GrinchsUltimatum 0xe8
+{
+SongTable(Song_GrinchsUltimatum,GrinchsUltimatum,0)
+#include "songs/GrinchsUltimatum.event"
+}
+#define Song_TheirOwnBrandOfJustice 0xe9
+{
+SongTable(Song_TheirOwnBrandOfJustice,TheirOwnBrandOfJustice,1)
+#include "songs/TheirOwnBrandOfJustice.event"
+}
+#define Song_TheRightRoad 0xec
+{
+SongTable(Song_TheRightRoad,TheRightRoad,0)
+#include "songs/TheRightRoad.event"
+}
 
 // 0xda is astarte lategame preps
 
 
 
 /* free numbers
-e8 e9 ec ee f3 104 105 106 107
+ee f3 104 105 106 107
 */
 
 {

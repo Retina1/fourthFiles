@@ -2,8 +2,217 @@
 //Modified by Nintenlord
 
 Recruit_Leize:
-UNIT Leize 0x0 0x1 Level(4,NPC,0) [3,8] 0x0 0x0 0x0 0x0 [Shortsword] NoAI
+UNIT Leize 0x0 0x1 Level(11,NPC,0) [3,8] 0x0 0x0 0x0 0x0 [Staff] NoAI
+UNIT
+Recruit_Wendy:
+UNIT Wendy 0x0 0x1 Level(8,NPC,0) [7,10] 0x0 0x0 0x0 0x0 [Wand,SleepGas] NoAI
+UNIT
+Recruit_Jim:
+UNIT Jim 0x0 0x1 Level(9,NPC,0) [10,6] 0x0 0x0 0x0 0x0 [Wand,Recurve] NoAI
+UNIT
+Recruit_Dalai:
+UNIT Dalai 0x0 0x1 Level(12,NPC,0) [11,12] 0x0 0x0 0x0 0x0 [Staff,Elixir] NoAI
+UNIT
+Recruit_Etto:
+UNIT Etto 0x0 0x1 Level(13,NPC,0) [1,12] 0x0 0x0 0x0 0x0 [Wand,Shortbow] NoAI
+UNIT
+Recruit_Alexandrus:
+UNIT Alexandrus 0x0 0x1 Level(10,NPC,0) [13,10] 0x0 0x0 0x0 0x0 [Staff,FictionScroll] NoAI
+UNIT
+Recruit_Nao:
+UNIT Nao 0x0 0x1 Level(3,NPC,0) [5,7] 0x0 0x0 0x0 0x0 [DownStaff] NoAI
 UNIT
 
+Recruit_Compass:
+UNIT Compass 0x0 0x1 Level(4,NPC,0) [3,8] 0x0 0x0 0x0 0x0 [Wand] NoAI
+UNIT
+Recruit_Katrin:
+UNIT Katrin 0x0 0x1 Level(11,NPC,0) [7,10] 0x0 0x0 0x0 0x0 [Staff,Epee] NoAI
+UNIT
+Recruit_Sharon:
+UNIT Sharon 0x0 0x1 Level(9,NPC,0) [10,6] 0x0 0x0 0x0 0x0 [Staff,Bravant] NoAI
+UNIT
+Recruit_Ember:
+UNIT Ember 0x0 0x1 Level(14,NPC,0) [11,12] 0x0 0x0 0x0 0x0 [Staff,Sabre] NoAI
+UNIT
+Recruit_Brugaris:
+UNIT Brugaris 0x0 0x1 Level(16,NPC,0) [1,12] 0x0 0x0 0x0 0x0 [DownStaff] NoAI
+UNIT
+Recruit_Tenney:
+UNIT Tenney 0x0 0x1 Level(8,NPC,0) [13,10] 0x0 0x0 0x0 0x0 [Staff,Medica] NoAI
+UNIT
+Recruit_Vitruvius:
+UNIT Vitruvius 0x0 0x1 Level(13,NPC,0) [5,7] 0x0 0x0 0x0 0x0 [Epee,Elixir] NoAI
+UNIT
+
+Recruit_DreadJenny:
+UNIT DreadJenny 0x0 0x1 Level(6,NPC,0) [3,8] 0x0 0x0 0x0 0x0 [Wand,VineWhip] NoAI
+UNIT
+Recruit_Quinn:
+UNIT Quinn 0x0 0x1 Level(11,NPC,0) [7,10] 0x0 0x0 0x0 0x0 [Staff] NoAI
+UNIT
+Recruit_Margitte:
+UNIT Margitte 0x0 0x1 Level(9,NPC,0) [10,6] 0x0 0x0 0x0 0x0 [Staff,Vulnerary] NoAI
+UNIT
+Recruit_Damien:
+UNIT Damien 0x0 0x1 Level(13,NPC,0) [11,12] 0x0 0x0 0x0 0x0 [DownStaff] NoAI
+UNIT
+Recruit_MeansDeath:
+UNIT MeansDeath 0x0 0x1 Level(14,NPC,0) [1,12] 0x0 0x0 0x0 0x0 [Staff,HazeWhip] NoAI
+UNIT
+Recruit_TheUnexpected:
+UNIT TheUnexpected 0x0 0x1 Level(15,NPC,0) [13,10] 0x0 0x0 0x0 0x0 [Godendag] NoAI
+UNIT
+Recruit_Mimi:
+UNIT Mimi 0x0 0x1 Level(8,NPC,0) [5,7] 0x0 0x0 0x0 0x0 [Wand,Medica,Medica] NoAI
+UNIT
+
+//apotehcary
+Leize_RecruitEvent:
+GuildRecruit(Leize,Guild_Leize_Dialogue,0x20)
+EndEvent
+Wendy_RecruitEvent:
+GuildRecruit(Wendy,Guild_Wendy_Dialogue,0x21)
+EndEvent
+Jim_RecruitEvent:
+GuildRecruit(Jim,Guild_Jim_Dialogue,0x22)
+EndEvent
+Dalai_RecruitEvent:
+GuildRecruit(Dalai,Guild_Dalai_Dialogue,0x23)
+EndEvent
+Etto_RecruitEvent:
+GuildRecruit(Etto,Guild_Etto_Dialogue,0x24)
+EndEvent
+Alexandrus_RecruitEvent:
+GuildRecruit(Alexandrus,Guild_Alexandrus_Dialogue,0x25)
+EndEvent
+Nao_RecruitEvent:
+GuildRecruit(Nao,Guild_Nao_Dialogue,0x26)
+EndEvent
+
+//encircler
+Compass_RecruitEvent:
+GuildRecruit(Compass,Guild_Compass_Dialogue,0x20)
+EndEvent
+Katrin_RecruitEvent:
+GuildRecruit(Katrin,Guild_Katrin_Dialogue,0x21)
+EndEvent
+Sharon_RecruitEvent:
+GuildRecruit(Sharon,Guild_Sharon_Dialogue,0x22)
+EndEvent
+Ember_RecruitEvent:
+GuildRecruit(Ember,Guild_Ember_Dialogue,0x23)
+EndEvent
+Brugaris_RecruitEvent:
+GuildRecruit(Brugaris,Guild_Brugaris_Dialogue,0x24)
+EndEvent
+Tenney_RecruitEvent:
+GuildRecruit(Tenney,Guild_Tenney_Dialogue,0x25)
+EndEvent
+Vitruvius_RecruitEvent:
+GuildRecruit(Vitruvius,Guild_Vitruvius_Dialogue,0x26)
+EndEvent
+
+//caller
+DreadJenny_RecruitEvent:
+GuildRecruit(DreadJenny,Guild_DreadJenny_Dialogue,0x20)
+EndEvent
+Quinn_RecruitEvent:
+GuildRecruit(Quinn,Guild_Quinn_Dialogue,0x21)
+EndEvent
+Margitte_RecruitEvent:
+GuildRecruit(Margitte,Guild_Margitte_Dialogue,0x22)
+EndEvent
+Damien_RecruitEvent:
+GuildRecruit(Damien,Guild_Damien_Dialogue,0x23)
+EndEvent
+MeansDeath_RecruitEvent:
+GuildRecruit(MeansDeath,Guild_MeansDeath_Dialogue,0x24)
+EndEvent
+TheUnexpected_RecruitEvent:
+GuildRecruit(TheUnexpected,Guild_TheUnexpected_Dialogue,0x25)
+EndEvent
+Mimi_RecruitEvent:
+GuildRecruit(Mimi,Guild_Mimi_Dialogue,0x26)
+EndEvent
+
+GuildhallLoadApothecaries:
+FADI 10; CLEN 0; LOAD1 0x0 BehindCounterGerson; LOAD1 0x0 GuildmasterCalledIn
+GuildLoadFlagReset
+GuildLoad(Leize,Recruit_Leize,0x1)
+GuildLoad(Wendy,Recruit_Wendy,0x2)
+GuildLoad(Jim,Recruit_Jim,0x3)
+GuildLoad(Dalai,Recruit_Dalai,0x4)
+GuildLoad(Etto,Recruit_Etto,0x5)
+GuildLoad(Alexandrus,Recruit_Alexandrus,0x6)
+GuildLoad(Nao,Recruit_Nao,0x7)
+FADU 10
+ENDA
+
+GuildhallLoadEncirclers:
+FADI 10; CLEN 0; LOAD1 0x0 BehindCounterGerson; LOAD1 0x0 GuildmasterCalledIn
+GuildLoadFlagReset
+GuildLoad(Compass,Recruit_Compass,0x1)
+GuildLoad(Katrin,Recruit_Katrin,0x2)
+GuildLoad(Sharon,Recruit_Sharon,0x3)
+GuildLoad(Ember,Recruit_Ember,0x4)//ember quest
+GuildLoad(Brugaris,Recruit_Brugaris,0x5)
+GuildLoad(Tenney,Recruit_Tenney,0x6)
+GuildLoad(Vitruvius,Recruit_Vitruvius,0x7)
+CHECK_ALLEGIANCE Brugaris
+SVAL 0x1 0x1
+BNE 0x69 0xc 0x1
+//fuck you brugaris
+LevelUpSkill(Brugaris,15)
+LevelUpSkill(Brugaris,15)
+LevelUpSkill(Brugaris,16)
+LevelUpSkill(Brugaris,16)
+LevelUpSkill(Brugaris,17)
+LevelUpSkill(Brugaris,17)
+LevelUpSkill(Brugaris,18)
+LevelUpSkill(Brugaris,18)
+LevelUpSkill(Brugaris,19)
+LevelUpSkill(Brugaris,19)
+LevelUpSkill(Brugaris,20)
+LevelUpSkill(Brugaris,20)
+LevelUpSkill(Brugaris,21)
+LevelUpSkill(Brugaris,21)
+LevelUpSkill(Brugaris,22)
+LevelUpSkill(Brugaris,22)
+LABEL 0x69
+FADU 10
+ENDA
+
+GuildhallLoadCallers:
+FADI 10; CLEN 0; LOAD1 0x0 BehindCounterGerson; LOAD1 0x0 GuildmasterCalledIn
+GuildLoadFlagReset
+GuildLoad(DreadJenny,Recruit_DreadJenny,0x1)
+GuildLoad(Quinn,Recruit_Quinn,0x2)
+GuildLoad(Margitte,Recruit_Margitte,0x3)
+GuildLoad(Damien,Recruit_Damien,0x4)
+GuildLoad(MeansDeath,Recruit_MeansDeath,0x5)
+GuildLoad(TheUnexpected,Recruit_TheUnexpected,0x6)
+GuildLoad(Mimi,Recruit_Mimi,0x7)
+FADU 10
+ENDA
+
 GuildhallLifeflowMenuEvent:
+CallMenu(RecruitLifeflowMenu)
+SVAL 0x1 0
+BNE 0x2000 0xc 0x1
+CALL GuildhallLoadApothecaries
+GOTO 0x2008
+LABEL 0x2000
+SVAL 0x1 1
+BNE 0x2001 0xc 0x1
+CALL GuildhallLoadEncirclers
+GOTO 0x2008
+LABEL 0x2001
+SVAL 0x1 2
+BNE 0x2002 0xc 0x1
+CALL GuildhallLoadCallers
+GOTO 0x2008
+LABEL 0x2002
+SystemText(ErrorHandlerText)
+LABEL 0x2008
 ENDA

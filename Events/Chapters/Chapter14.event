@@ -69,6 +69,11 @@ UNIT
 
 EnemyUnits:
 //military is asketans
+UNIT MilitaryGeneric Myrmidon 0x0 Level(17,Enemy,1) [8,11] 0x0 0x0 0x0 0x0 [Magebane] NeverMoveAI
+UNIT MilitaryGeneric Myrmidon 0x0 Level(17,Enemy,1) [10,12] 0x0 0x0 0x0 0x0 [Muzzler] NoAI
+UNIT MilitaryGeneric Myrmidon 0x0 Level(17,Enemy,1) [12,11] 0x0 0x0 0x0 0x0 [Magebane] NeverMoveAI
+
+//run
 UNIT MilitaryGeneric Landsknecht 0x0 Level(17,Enemy,1) [7,0] 0x0 0x0 0x0 0x0 [Magebane] AttackInRangeAI
 UNIT MilitaryGeneric Landsknecht 0x0 Level(17,Enemy,1) [13,0] 0x0 0x0 0x0 0x0 [Magebane] AttackInRangeAI
 UNIT MilitaryGeneric Landsknecht 0x0 Level(17,Enemy,1) [8,0] 0x0 0x0 0x0 0x0 [Muzzler] AttackInRangeAI

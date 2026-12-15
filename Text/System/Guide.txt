@@ -7,6 +7,52 @@ Mechanics[X]
 This entry has not[N]
 yet been written.[X]
 
+##GuideLifeflow
+Lifeflow Mechanics[X]
+
+##GuideLifeflowDesc
+Encircler and Caller have[N]
+some unusual mechanics.[N]
+This entry will cover them.[N]
+[N]
+Encircler: Encircler's arts[N]
+will initiate a Circle state.[N]
+An Encircler with an active[N]
+Circle has their movement set[N]
+to 0, and will, at the start[N]
+of every player phase, apply[N]
+an effect to all enemies in[N]
+the Circle's range (typically[N]
+8 range). If this effect is[N]
+an ailment, it rolls odds[N]
+for each individual enemy.[N]
+A Circle lasts until ended[N]
+through use of a Burst.[N]
+A Burst skill will apply[N]
+at the start of the next[N]
+player phase, and end the[N]
+Circle upon resolution.[N]
+Heal and Mighty Burst do[N]
+not give the current Circle[N]
+one last chance to apply,[N]
+while Cataclysm Burst does.[N]
+You can also use another[N]
+Circle with a Circle active[N]
+to swap the Circle in use.[N]
+[N]
+Caller: Callers summon Souls[N]
+to use for their skills.[N]
+If a Caller skill destroys[N]
+a Soul as cost, the Soul[N]
+destruction priority is[N]
+as follows:[N]
+Asteria > Bellamy > Cheese[N]
+You may be able to remember[N]
+this through their initials,[N]
+A > B > C. Make sure to keep[N]
+this in mind so you know[N]
+which Soul gets destroyed.[X]
+
 ##GuideDictionary
 Terminology Reference[X]
 
@@ -268,6 +314,19 @@ The cog as white as milk.[N]
 The tape as red as blood.[N]
 The wire as yellow as corn.[N]
 The oil as pure as gold.[X]
+
+##Quest1_9x_Guide
+Find the missing shipment,[N]
+wherever it ended up.[N]
+Probably not in Asketa.[X]
+
+##Quest2_9x_Guide
+Seek and slay the scourge of[N]
+the fish population within[N]
+the Clouded Wastes.[X]
+
+##Quest1_10x_Guide
+tbd[X]
 
 
 ##GuideSectionRecap

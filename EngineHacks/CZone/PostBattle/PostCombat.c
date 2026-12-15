@@ -30,6 +30,7 @@ void RunPostCombatSkills(void)
 		SetActiveArt(&gBattleActor.unit,0);
 	}
 	ApplyDuelistGaleDuelist(gActiveUnit);
+	ApplyApothecaryForager(gActiveUnit);
 	infoIconCache->hpCache[gActiveUnit->index] = GetUnitMaxHp(gActiveUnit);
 	
 }

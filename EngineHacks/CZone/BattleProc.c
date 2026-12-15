@@ -64,6 +64,13 @@ s8 StatusOddsRollBattle(struct BattleUnit* attacker, struct BattleUnit* defender
 			accuracy = accuracy + 25;
 	}
 	
+	if (UNIT_HAS_SKILL(&attacker->unit,BOT,skill_131)){
+		struct DebuffEntry* entry = GetUnitBuffsDebuffs(&defender->unit);
+		if (entry->debuff1) {
+			accuracy = 100;
+		}
+	}
+	
 	if (accuracy < 5){
 		accuracy = 5;
 	}

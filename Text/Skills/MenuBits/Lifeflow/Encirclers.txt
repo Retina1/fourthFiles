@@ -1,0 +1,63 @@
+##UM_CharmingCircle
+ Charming Cir.[X]
+##UM_CharmingCircleDesc
+A circle of weakness.[N]
+Cost: 2 Durability.[X]
+
+##UM_AtrophicCircle
+ Atrophic Cir.[X]
+##UM_AtrophicCircleDesc
+A circle of frailty.[N]
+Cost: 2 Durability.[X]
+
+##UM_DrainingCircle
+ Draining Cir.[X]
+##UM_DrainingCircleDesc
+A circle of absorption.[N]
+Cost: 3 Durability.[X]
+
+##UM_MutingCircle
+ Muting Circle[X]
+##UM_MutingCircleDesc
+A circle of silence.[N]
+Cost: 2 Durability.[X]
+
+##UM_ToxicCircle
+ Toxic Circle[X]
+##UM_ToxicCircleDesc
+A circle of venom.[N]
+Cost: 3 Durability.[X]
+
+##UM_SlumberingCircle
+ Slumbering C.[X]
+##UM_SlumberingCircleDesc
+A circle of dreams.[N]
+Cost: 5 Durability.[X]
+
+##UM_ChaosCircle
+ Chaos Circle[X]
+##UM_ChaosCircleDesc
+A circle of fury.[N]
+Cost: 6 Durability.[X]
+
+##UM_StoningCircle
+ Stoning Cir.[X]
+##UM_StoningCircleDesc
+A circle of imprisonment.[N]
+Cost: 8 Durability.[X]
+
+##UM_HealBurst
+ Heal Burst[X]
+##UM_HealBurstDesc
+A burst of vitality.[N]
+Cost: 5 Durability.[X]
+##UM_MightyBurst
+ Mighty Burst[X]
+##UM_MightyBurstDesc
+A burst of power.[N]
+Cost: 7 Durability.[X]
+##UM_CataclysmBurst
+ Cataclysm B.[X]
+##UM_CataclysmBurstDesc
+A burst of infinity.[N]
+Cost: 9 Durability.[X]

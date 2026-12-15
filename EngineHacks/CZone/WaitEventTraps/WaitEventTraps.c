@@ -147,7 +147,7 @@ void UnitApplyWorkingMovementScript(struct Unit* unit, int x, int y)
 
         } // switch (*it)
 
-        if (!(UNIT_CATTRIBUTES(unit) & (CA_THIEF | CA_FLYER | CA_ASSASSIN)))
+        if (!(UNIT_CATTRIBUTES(unit) & (CA_FLYER)))
         {
             if (gBmMapHidden[y][x] & HIDDEN_BIT_TRAP)
             {

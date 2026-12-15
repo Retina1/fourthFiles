@@ -136,5 +136,25 @@ MenuOption(Class_SkyKnight, ClassDesc_SkyKnight, 0)
 MenuOption(Class_ScaleKnight, ClassDesc_ScaleKnight, 0)
 MenuTerminator
 
+ALIGN 4
+RecruitLifeflowMenu:
+MenuDefinition(8, 6, 14, 0, 1, RecruitLifeflowMenuOptions)
+
+ALIGN 4
+RecruitLifeflowMenuOptions:
+MenuOption(Class_Apothecary, ClassDesc_Apothecary, 0)
+MenuOption(Class_Encircler, ClassDesc_Encircler, 0)
+MenuOption(Class_Caller, ClassDesc_Caller, 0)
+MenuTerminator
+
+ALIGN 4
+RecruitSenatusMenu:
+MenuDefinition(8, 8, 14, 0, 1, RecruitSenatusMenuOptions)
+
+ALIGN 4
+RecruitSenatusMenuOptions:
+MenuOption(Class_Noble, ClassDesc_Noble, 0)
+MenuOption(Class_Duelist, ClassDesc_Duelist, 0)
+MenuTerminator
 
 #include "LordSplitMenuPlus.lyn.event"

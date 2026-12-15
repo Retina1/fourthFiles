@@ -1,0 +1,90 @@
+##Guild_Leize_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Leize]
+Leize here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Leize]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Leize]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Leize]
+return here[A][X]
+
+##Guild_Wendy_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Wendy]
+Wendy here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Wendy]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Wendy]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Wendy]
+return here[A][X]
+
+##Guild_Jim_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Jim]
+Jim here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Jim]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Jim]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Jim]
+return here[A][X]
+
+##Guild_Dalai_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Dalai]
+Dalai here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Dalai]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Dalai]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Dalai]
+return here[A][X]
+
+##Guild_Etto_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Etto]
+Etto here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Etto]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Etto]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Etto]
+return here[A][X]
+
+##Guild_Alexandrus_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Alexandrus]
+Alexandrus here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Alexandrus]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Alexandrus]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Alexandrus]
+return here[A][X]
+
+##Guild_Nao_Dialogue
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Nao]
+Nao here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Nao]
+accept here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Nao]
+deny here[A][X]
+##
+[FarLeft][Guildmaster][Left][Nathan][MidRight][Nao]
+return here[A][X]

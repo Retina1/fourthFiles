@@ -84,3 +84,9 @@ Senator[X]
 ##Desc_Senator
 An elected official of Belvarus,[N]
 armed with words over steel.[X]
+
+##Name_Illusion
+Illusion[X]
+##Desc_Illusion
+An illusory warrior, seemingly[N]
+made to guard something terrible.[X]

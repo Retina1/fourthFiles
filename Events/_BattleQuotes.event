@@ -132,7 +132,7 @@ UnspecifiedBattleEvent(BossGuildmaster,EndgameB,0x10,EndgameBGuildmasterBattleEv
 //the vermin
 UnspecifiedBattleConvo(Ratatoskr,Stratum1F2,0x28,Ratatoskr_Battle1)
 UnspecifiedBattleConvo(Ratatoskr,Stratum2F1,0x28,Ratatoskr_Battle2)
-UnspecifiedBattleConvo(Ratatoskr,Stratum3F2,0x28,Ratatoskr_Battle1)
+UnspecifiedBattleConvo(Ratatoskr,Stratum3F3,0x28,Ratatoskr_Battle3)
 UnspecifiedBattleConvo(Ratatoskr,Stratum4F2,0x28,Ratatoskr_Battle1)
 UnspecifiedBattleConvo(Ratatoskr,Stratum5AF2,0x28,Ratatoskr_Battle1)
 UnspecifiedBattleConvo(Ratatoskr,Stratum5BF2,0x28,Ratatoskr_Battle1)

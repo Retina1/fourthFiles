@@ -27,6 +27,27 @@ void GoodbyeAxes(struct EventEngineProc* proc) {
 		unit->items[j] = 0;
 	}
 }
+//doll
+void GetDollOnHand(struct EventEngineProc* proc) {
+	struct Unit* unit = GetUnitFromCharId(1);
+	for (int j = 0; j < 5; j++) {
+		int item = GetItemIndex(unit->items[j]);
+		if (item == 0xfc) {
+			gEventSlots[0xc] = 1;
+			return;
+		}
+	}
+	gEventSlots[0xc] = 0;
+}
+void GoodbyeDoll(struct EventEngineProc* proc) {
+	struct Unit* unit = GetUnitFromCharId(1);
+	for (int j = 0; j < 5; j++) {
+		int item = GetItemIndex(unit->items[j]);
+		if (item == 0xfc) {
+			unit->items[j] = 0;
+		}
+	}
+}
 
 //ch14
 void Ch14UndeployUnitsASMC(struct EventEngineProc* proc) {

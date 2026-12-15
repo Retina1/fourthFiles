@@ -22,7 +22,7 @@ SlowDancingInTheDark_001:
  BYTE   KEYSH   SlowDancingInTheDark_key+0
 Label_01151D22:
  BYTE   TEMPO   88*SlowDancingInTheDark_tbs/2
- BYTE   VOICE   100
+ BYTE   VOICE   81
  BYTE   VOL   43*SlowDancingInTheDark_mvl/mxv
  BYTE   PAN   c_v+0
  BYTE   W96
@@ -2018,7 +2018,7 @@ SlowDancingInTheDark_005:
 //  #05 //000   ----------------------------------------
  BYTE   KEYSH   SlowDancingInTheDark_key+0
 Label_F9281E:
- BYTE   VOICE   81
+ BYTE   VOICE   100
  BYTE   VOL   37*SlowDancingInTheDark_mvl/mxv
  BYTE   PAN   c_v+0
  BYTE   TIE  Gn2  v052

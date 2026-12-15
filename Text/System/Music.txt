@@ -48,6 +48,8 @@ The End of Raging Waves (PacoScarso)[X]
 Cyclopean Haunt (PacoScarso)[X]
 ##SongTitle_ScatterAbout
 Scatter About (PacoScarso)[X]
+##SongTitle_TheirOwnBrandOfJustice ^
+Their Own Brand of Justice (PacoScarso)[X]
 
 ##SourceTitle_EtrianOdyssey4
 Etrian Odyssey IV[X]
@@ -283,6 +285,11 @@ Yeah Yeah Yeahs[X]
 ##SongTitle_Maps
 Maps[X]
 
+##SourceTitle_PilotRedSun
+PilotRedSun[X]
+##SongTitle_GrinchsUltimatum
+Grinch's Ultimatum (BobbyAsaka)[X]
+
 ##SourceTitle_PicrossDS
 Picross DS[X]
 ##SongTitle_Ambient
@@ -340,6 +347,8 @@ Akrillic[X]
 FE: New Mystery of the Emblem[X]
 ##SongTitle_MurderousPuppets
 Murderous Puppets[X]
+##SongTitle_TheRightRoad
+The Right Road[X]
 
 ##SourceTitle_FE16
 Fire Emblem: Three Houses[X]

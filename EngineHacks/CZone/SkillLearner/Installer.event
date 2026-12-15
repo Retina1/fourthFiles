@@ -54,8 +54,8 @@ POIN BrawlerSkillLabels
 POIN HunterSkillLabels
 POIN SkyKnightSkillLabels
 POIN ScaleKnightSkillLabels
-POIN SkillLabels
-POIN SkillLabels
+POIN ApothecarySkillLabels
+POIN EncirclerSkillLabels
 POIN SkillLabels
 POIN NobleSkillLabels
 POIN SkillLabels //duel
@@ -117,6 +117,8 @@ ReqEntry(,)
 ReqTerm
 */
 
+
+
 ALIGN 4
 SkillLabels:
 OneLevelSkillLabel(PlaceholderLabel,NoReq)//0
@@ -135,6 +137,131 @@ FiveLevelSkillLabel(PlaceholderLabel,NoReq)//12
 FiveLevelSkillLabel(PlaceholderLabel,NoReq)
 FiveLevelSkillLabel(PlaceholderLabel,NoReq)
 SkillLabelTerminator
+
+ALIGN 4
+EncirclerSkillLabels:
+OneLevelSkillLabel(FocusedDefenseSkill,NoReq)//0
+OneLevelSkillLabel(LifesFlowSkill,NoReq)
+OneLevelSkillLabel(BlessedGuardSkill,BlessedGuardReq)
+OneLevelSkillLabel(UnrootedSkill,PromotedReq)
+TwoLevelSkillLabel(CharmingCircleSkill,NoReq)//4
+TwoLevelSkillLabel(AtrophicCircleSkill,AtrophicCircleReq)
+TwoLevelSkillLabel(DrainingCircleSkill,DrainingCircleReq)
+ThreeLevelSkillLabel(MutingCircleSkill,NoReq)//7
+ThreeLevelSkillLabel(ToxicCircleSkill,NoReq)
+ThreeLevelSkillLabel(SlumberingCircleSkill,SlumberingCircleReq)
+ThreeLevelSkillLabel(ChaosCircleSkill,ChaosCircleReq)
+ThreeLevelSkillLabel(StoningCircleSkill,StoningCircleReq)
+FiveLevelSkillLabel(HealBurstSkill,HealBurstReq)//12
+FiveLevelSkillLabel(MightyBurstSkill,MightyBurstReq)
+FiveLevelSkillLabel(CataclysmBurstSkill,CataclysmBurstReq)
+SkillLabelTerminator
+
+ALIGN 4
+BlessedGuardReq:
+ReqEntry(5,2)
+ReqTerm
+ALIGN 4
+AtrophicCircleReq:
+ReqEntry(4,1)
+ReqTerm
+ALIGN 4
+DrainingCircleReq:
+ReqEntry(5,1)
+ReqTerm
+ALIGN 4
+SlumberingCircleReq:
+ReqEntry(7,2)
+ReqTerm
+ALIGN 4
+ChaosCircleReq:
+ReqEntry(8,2)
+ReqTerm
+ALIGN 4
+StoningCircleReq:
+ReqPromo
+ReqEntry(9,3)
+ReqEntry(10,3)
+ReqTerm
+ALIGN 4
+HealBurstReq:
+ReqEntry(4,1)
+ReqEntry(7,1)
+ReqTerm
+ALIGN 4
+MightyBurstReq:
+ReqEntry(5,2)
+ReqEntry(8,3)
+ReqTerm
+ALIGN 4
+CataclysmBurstReq:
+ReqPromo
+ReqEntry(13,5)
+ReqEntry(6,2)
+ReqTerm
+
+
+ALIGN 4
+ApothecarySkillLabels:
+OneLevelSkillLabel(ForagerSkill,NoReq)//0
+OneLevelSkillLabel(HarshHerbsSkill,NoReq)
+OneLevelSkillLabel(PotentHerbsSkill,PotentHerbsReq)
+OneLevelSkillLabel(MaximizePotentialSkill,PromotedReq)
+TwoLevelSkillLabel(SluggishHerbSkill,NoReq)//4
+TwoLevelSkillLabel(FragileHerbSkill,NoReq)
+TwoLevelSkillLabel(KnockoutHerbSkill,KnockoutHerbReq)
+ThreeLevelSkillLabel(HealingHerbSkill,NoReq)//7
+ThreeLevelSkillLabel(RefreshingHerbSkill,RefreshingHerbReq)
+ThreeLevelSkillLabel(HerbBoostSkill,HerbBoostReq)
+ThreeLevelSkillLabel(SmokeBombSkill,SmokeBombReq)
+ThreeLevelSkillLabel(FuryHerbSkill,FuryHerbReq)
+FiveLevelSkillLabel(CorrosiveHerbSkill,CorrosiveHerbReq)//12
+FiveLevelSkillLabel(TrappedHerbSkill,TrappedHerbReq)
+FiveLevelSkillLabel(MiracleHerbSkill,MiracleHerbReq)
+SkillLabelTerminator
+
+ALIGN 4
+PotentHerbsReq:
+ReqEntry(6,1)
+ReqTerm
+ALIGN 4
+KnockoutHerbReq:
+ReqEntry(4,1)
+ReqEntry(5,1)
+ReqTerm
+ALIGN 4
+RefreshingHerbReq:
+ReqEntry(7,2)
+ReqTerm
+ALIGN 4
+HerbBoostReq:
+ReqEntry(7,3)
+ReqTerm
+ALIGN 4
+SmokeBombReq:
+ReqEntry(6,1)
+ReqTerm
+ALIGN 4
+FuryHerbReq:
+ReqPromo
+ReqEntry(2,1)
+ReqEntry(9,3)
+ReqTerm
+ALIGN 4
+CorrosiveHerbReq:
+ReqEntry(6,2)
+ReqEntry(9,3)
+ReqTerm
+ALIGN 4
+TrappedHerbReq:
+ReqEntry(10,3)
+ReqTerm
+ALIGN 4
+MiracleHerbReq:
+ReqPromo
+ReqEntry(11,3)
+ReqEntry(12,5)
+ReqTerm
 
 ALIGN 4
 ScaleKnightSkillLabels:

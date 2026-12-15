@@ -277,7 +277,7 @@ your just reward.[AN][Close][Clear][BackupFeefasnan]
 
 ##Ratatoskr_Encounter3
 You decide to investigate a rustling[N]
-sound within the dense dunes.[AN]
+sound within the dense wastes.[AN]
 A small shadow darts by your feet,[N]
 and instantly your blood runs cold.[AN]
 Collecting yourself, you come face[N]

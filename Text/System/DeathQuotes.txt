@@ -10,62 +10,68 @@ Yesterday is done.[A][X]
 Some truths were never[N]
 meant to be remembered.[A][X]
 
-##XavensDeath
+##C18CXavensDeath
 [MidLeft][Xavens]
-I can't fall[...][N]
-I'm mighty[...][AN]
-I'm power itself[...][N]
-I'm the heart[...][A][N]
-of the end[...][AN][EyesClose]
-I[...] I am[...] inimitable[...][A][X]
+I[...] I am[...] inimitable[...][N]
+Don't you[...] forget[...][A][EyesClose][X]
+
+##C18CEgilDeath
+[MidLeft][Egil]
+I shall know peace[...][AN][EyesClose]
+And yet[...] My duty[N]
+shall go undone[...][A][X]
+
+##C18CHarlaDeath
+[MidLeft][Harla][EyesClose]
+Rana[...] I wasn't[...][N]
+I'm not ready[...][A][X]
+
+##C18CRanaDeath
+[MidLeft][Rana]
+Piorin[...] Your memory[N]
+fades with me[...][AN][EyesClose]
+I shall know you[N]
+once again[...][A][X]
+
+##C18AEgilDeath
+[MidLeft][Egil]
+My life[...] I know it[N]
+had meaning[...][AN][EyesClose]
+Their acts[...] give[N]
+it meaning[...][A][X]
 
 ##C19AXavensDeath
 [MidLeft][Xavens]
 There will be rest[...][AN][EyesClose]
 For me[...] For all[...][N]
-The end[...] will come[...][AN]
-Don't you[...] forget[...][A][X]
+The end will come[...][AN]
+Don't you forget[...][A][X]
 
-##EgilDeath
-[MidLeft][Egil]
-Lady Rana[...][N]
-Ser Harla[...][AN][EyesClose]
-Forgive me[...][N]
-My atonement[...][A][X]
-
-##HarlaDeath
-[MidLeft][Harla][EyesClose]
-Rana[...] I wasn't[...][N]
-I'm not[...] ready[...][A][X]
+##C21AHarlaDeath
+[MidLeft][Harla]
+It's[...] too late[...][N]
+She'll[...] end everything[...][AN][EyesClose]
+Rana[...] I only wanted[N]
+to be at your side[...][A][X]
 
 ##EndgameARanaDeath
 [MidLeft][Rana]
-[Guild][...] How can you[...][N]
-live like this[...]?[AN]
-Live without[...] fear[...][N]
+[Guild][...] How can[N]
+you live like this[...]?[AN]
+Live without fear[...][N]
 Holding onto hope[...][AN][EyesClose]
-I[...] I wish I could[...][N]
+I[...] I wish I could[N]
 understand you[...][AN]
-There is[...] no future[...][N]
+There is no future[...][N]
 Not for[...] us[...][AN]
-Not[...] for[...] me[...][X]
-
-##RanaDeath
-[MidLeft][Rana]
-I[...] finally get it[...][N]
-At last[...][AN][EyesClose]
-Live your life[...][N]
-Not for the end[...][AN]
-But for it all[...][AN]
-[...]Piorin[...] I see[...][N]
-you[...] again[...][A][X]
+Not[...] for me[...][X]
 
 ##SwiftDeath
 [MidLeft][Swift]
 Ember[...] Frost[...][AN]
-I just wanted you[...][N]
+I just wanted you[N]
 to die in my arms[...][AN][EyesClose]
-Is that so much[...][N]
+Is that so much[N]
 to ask for[...]?[A][X]
 
 ##WeberDeath
@@ -79,38 +85,46 @@ was all worth it[...][A][X]
 
 ##FirstDeath
 [MidLeft][First]
-Damned rats[...] Asketa will[...][N]
+Damned rats[...] Asketa will[N]
 not fall to you[...][AN][EyesClose]
-You will not[...] rob me[...][N]
+You[...] will not rob me[N]
 of my life's meaning[...][A][X]
 
 ##SecondDeath
 [MidLeft][Second]
 I can't[...] accept this[...][N]
-Undone by[...] you[...][AN][EyesClose]
-I thought Asketa[...] so much[N]
+Undone by you[...][AN][EyesClose]
+I thought Asketa so much[N]
 stronger[...] than you[...][A][X]
 
 ##IseauDeath
 [MidLeft][Iseau]
 To be lain so low[...][N]
 And by you, no less[...][AN][EyesClose]
-Still[...] All I can do[...][N]
-is face it with[...] dignity[...][A][X]
+Still[...] All I can do[N]
+is face it[...] with dignity[...][A][X]
 
 ##AngelicaDeath
 [MidLeft][Angelica]
 I wasn't made for this[...][N]
-I was made for[...] peace[...][AN][EyesClose]
+I was made for peace[...][AN][EyesClose]
 Let me live[...] in times[N]
 of peace[...] at last[...][A][X]
 
 ##StephenDeath
 [MidLeft][Stephen]
 So it ends[...] The future[N]
-is in[...] your hands[...][AN][EyesClose]
+is in your hands[...][AN][EyesClose]
 What path[...] shall you[N]
 lead them all down[...]?[A][X]
+
+
+##C19BGersonDeath
+[MidLeft][Gerson]
+Guildmaster[...] I lived[N]
+in your name[...][AN][EyesClose]
+Did[...] I do well? Can[...][N]
+Can I be proud[...]?[A][X]
 
 ##EndgameBGuildmasterBattle
 [MidLeft][Guildmaster]
@@ -127,22 +141,22 @@ at last take action.[AN]
 ##GuildmasterDeath
 [MidLeft][Guildmaster]
 Nathan[...] [Guild][...][AN]
-You truly tread the road[...][N]
+You truly tread the road[N]
 to this world's ruin[...][AN]
-And yet[...] I find myself[...][N]
+And yet[...] I find myself[N]
 nothing but proud[...][AN]
 If it is truly[...] what you[N]
 wish for[...][AN][Smile]
 Hold your heads high[...][N]
 Follow the road[...][AN][EyesClose]
-Follow it[...] to the end[...][N]
+Follow it to the end[...][N]
 Uncertain[...] Unafraid[...][A][X]
 
 ##BossAstarteDeath
 [MidLeft][Astarte]
 So everything[...] meant nothing[...][N]
-All my[...] sacrifice[...][AN]
-To hell[...] with you all[...][N]
+All my sacrifice[...][AN]
+To hell with you all[...][N]
 To hell[...] with dreams[...][AN][EyesClose]
 To hell with[...] all this[N]
 damnable land[...][A][X]
@@ -150,35 +164,34 @@ damnable land[...][A][X]
 ##BossGoreDeath
 [MidLeft][GoreEyepatch]
 I thought I was[...] so close[...][N]
-I could change[...] it all[...][AN]
+I could change it all[...][AN]
 But once again[...] Your ideals[...][N]
 They're what triumphed[...][AN][EyesClose]
 If it had to happen[...][N]
-By[...] your[...] hands[...][AN]
+By your hands[...][AN]
 I can[...] accept that[...][A][X]
 
 ##NathanDeath
 [MidRight][Nathan]
-I wanted[...] to make[...][N]
+I wanted[...] to make[N]
 something of my life[...][AN][EyesClose]
-Is that[...] so wrong[...]?[A][X]
+Is that so wrong[...]?[A][X]
 ##AstarteDeath
 [MidRight][Astarte]
-I can't[...] die[...][AN][EyesClose]
-I haven't[...] gotten[...][N]
+I can't die[...][AN][EyesClose]
+I haven't gotten[N]
 my dreams[...][A][X]
 ##GoreDeath
 [MidRight][Gore]
-Nathan[...] Astarte[...][AN]
-Make this mean[...][N]
-anything[...][A][EyesClose][X]
+Nathan[...] Astarte[...][N]
+Make this mean anything[...][A][EyesClose][X]
 ##CleoneDeath
 [MidRight][Cleone]
-This is[...] simply what[...][N]
+This is[...] simply what[N]
 I deserve[...][A][EyesClose][X]
 ##BenthusRetreat
 [MidRight][Benthus]
-I will[...] not die[...][N]
+I will not die[...][N]
 like a dog[...][AN]
 Cover my retreat![A][X]
 ##HelmanDeath
@@ -191,29 +204,29 @@ Shame, then[...][A][X]
 [...][A][EyesClose][X]
 ##KrystDeath
 [MidRight][Kryst]
-I didn't[...] sign up[...][N]
+I didn't[...] sign up[N]
 for any of this[...][A][EyesClose][X]
 ##GalvinDeath
 [MidRight][Galvin]
-Everything's[...] dark[...][N]
-Useless[...] I'm[...] useless[...][A][EyesClose][X]
+Everything's dark[...][N]
+Useless[...] I'm useless[...][A][EyesClose][X]
 ##IoriaDeath
 [MidRight][Ioria][Smile]
-I've had[...] a good life[...][N]
-I'm not[...] afraid[...][A][EyesClose][X]
+I've had a good life[...][N]
+I'm not afraid[...][A][EyesClose][X]
 ##FourthDeath
 [MidRight][Fourth]
-A new sun[...] will rise[...][AN][Smile]
+A new sun will rise[...][AN][Smile]
 I believe[...] in Asketa[...][A][EyesClose][X]
 ##GuildmasterRetreat
 [MidRight][Guildmaster]
 The League needs me.[N]
-I must[...] retreat.[AN][Smile]
+I must retreat.[AN][Smile]
 Don't be afraid[...][N]
-You've got this, Nathan.[A][X]
+It'll be alright, Nathan.[A][X]
 ##AnswererDeath
 [MidRight][Answerer]
-I now[...] see the[...][N]
+I now[...] see the[N]
 endless sky[...][A][EyesClose][X]
 ##AydaDeath
 [MidRight][Ayda]
@@ -243,7 +256,7 @@ Alas, damnable Marag[...][N]
 Culled in his prime[...][A][EyesClose][X]
 ##VelissaDeath
 [MidRight][Velissa]
-My weapon[...] Why won't[...][N]
+My weapon[...] Why won't[N]
 it do anything[...]?[A][EyesClose][X]
 ##FerrisDeath
 [MidRight][Ferris]
@@ -257,31 +270,31 @@ What a glorious[...] feeling[...][A][EyesClose][X]
 //knights
 ##DrogoDeath
 [MidRight][Drogo]
-No[...] I'll never know[...][N]
+No[...] I'll never know[N]
 what she wrote me[...][A][EyesClose][X]
 ##GretchenDeath
 [MidRight][Gretchen]
-My past[...] None of it[...][N]
+My past[...] None of it[N]
 matters one bit now[...][A][EyesClose][X]
 ##AllbringerDeath
 [MidRight][Allbringer]
-Find my boy[...] Tell 'im[...][N]
+Find my boy[...] Tell 'im[N]
 his dad loves him[...][A][EyesClose][X]
 ##HopfDeath
 [MidRight][Hopf]
 My life[...] really sucked[...][N]
-Where's my[...] mulligan[...]?[A][EyesClose][X]
+Where's my mulligan[...]?[A][EyesClose][X]
 ##SlynSpireDeath
 [MidRight][SlynSpire]
 Spire[...] Please don't leave[...][AN][EyesClose]
 Don't leave me behind[...][A][X]
 ##AlfonsoDeath
 [MidRight][Alfonso]
-Guess it's a warrior's end[...][N]
+Guess it's a warrior's end[N]
 for me[...] after all[...][A][EyesClose][X]
 ##SimonDeath
 [MidRight][Simon]
-Dad[...] Are you proud[...][N]
+Dad[...] Are you proud[N]
 of how I've lived[...]?[A][EyesClose][X]
 
 //fighters
@@ -319,10 +332,10 @@ out of my life[...][A][EyesClose][X]
 ##HallieDeath
 [MidRight][Hallie]
 Waves[...] I'm so[...][N]
-sorry[...] my love[...][A][EyesClose][X]
+sorry[...] My love[...][A][EyesClose][X]
 ##AnjelicaDeath
 [MidRight][Anjelica]
-Serafina[...] I only[...][N]
+Serafina[...] I only[N]
 wanted[...] you[...][A][EyesClose][X]
 ##RodneyDeath
 [MidRight][Rodney]
@@ -332,19 +345,19 @@ Die like a hero[...][A][EyesClose][X]
 [MidRight][Gamon]
 Wasn't so bad[...][N]
 Not a bad ending[...][AN][EyesClose]
-If it's gotta[...][N]
+If it's gotta[N]
 be this way[...][A][X]
 ##JaneDeath
 [MidRight][Jane]
-Aw[...] Is this the best[...][N]
+Aw[...] Is this the best[N]
 I really[...] could've[...]?[A][EyesClose][X]
 ##ElizaDeath
 [MidRight][Eliza][Smile]
 Sloppy work, dumbass[...][N]
-Left me[...] to bleed[...][A][EyesClose][X]
+Left me to bleed[...][A][EyesClose][X]
 ##TemiraDeath
 [MidRight][Temira]
-I just wanted[...] to be[...][N]
+I just wanted[...] to be[N]
 a better person[...][A][EyesClose][X]
 
 //scholars
@@ -367,16 +380,16 @@ I lived[...] I died[...][N]
 All[...] my way[...][A][EyesClose][X]
 ##LonsdaleDeath
 [MidRight][Lonsdale]
-I just hope[...] I'll be[...][N]
+I just hope I'll be[...][N]
 unforgotten[...][A][EyesClose][X]
 ##HugoDeath
 [MidRight][Hugo]
 My vengeance[...] My creation[...][N]
-Let the cycle[...] end[...][A][EyesClose][X]
+Let the cycle end[...][A][EyesClose][X]
 ##LyudDeath
 [MidRight][Lyud]
 The darkness[...] has come[...][N]
-But I won't be[...] taken[...][A][EyesClose][X]
+But I won't be taken[...][A][EyesClose][X]
 
 //medics
 ##TrishDeath
@@ -385,29 +398,29 @@ Don't worry[...] about me[...][N]
 This is[...] my own[...][A][EyesClose][X]
 ##AmosDeath
 [MidRight][Amos]
-June[...] I am unfit[...][N]
+June[...] I am unfit[N]
 for your side[...][A][EyesClose][X]
 ##RoslinDeath
 [MidRight][Roslin]
 I knew this might[...][N]
 I should've known[...][AN][EyesClose]
-I wasn't cut out[...][N]
+I wasn't cut out[N]
 for this life[...][A][X]
 ##WitericoDeath
 [MidRight][Witerico]
-Shit[...] I'll never get[...][N]
-my inheritance[...] now[...][A][EyesClose][X]
+Shit[...] I'll never get[N]
+my inheritance now[...][A][EyesClose][X]
 ##TychoDeath
 [MidRight][Tycho]
-Don't kill me[...] I'll make[...][N]
-it worth[...] your while[...][A][EyesClose][X]
+Don't kill me[...] I'll make[N]
+it worth your while[...][A][EyesClose][X]
 ##LilyDeath
 [MidRight][Lily]
 This[...] This can't be[...][N]
-This simply[...] isn't right[...][A][EyesClose][X]
+This simply isn't right[...][A][EyesClose][X]
 ##QuintonDeath
 [MidRight][Quinton][ToggleSmile]
-Vervoia[...] Take me into[...][N]
+Vervoia[...] Take me into[N]
 your warm embrace[...][A][EyesClose][X]
 
 //myrmidons
@@ -417,12 +430,12 @@ your warm embrace[...][A][EyesClose][X]
 This displeases me.)[A][X]
 ##MikaylaDeath
 [MidRight][Mikayla]
-I[...] I can't[...] If only I[...][N]
+I[...] I can't[...] If only I[N]
 were[...] stronger[...][A][EyesClose][X]
 ##CalliopeDeath
 [MidRight][Calliope]
 It's over[...] No more[...][N]
-No more[...] fear[...][A][EyesClose][X]
+No more fear[...][A][EyesClose][X]
 ##GhariDeath
 [MidRight][Ghari]
 Sing of my life[...][N]
@@ -443,19 +456,19 @@ Naomi[...][A][EyesClose][X]
 //riders
 ##AizenDeath
 [MidRight][Aizen]
-Whew[...] Guess I'm not[...][N]
+Whew[...] Guess I'm not[N]
 going any[...] further[...][A][EyesClose][X]
 ##JohnnieDeath
 [MidRight][Johnnie]
-Friends[...] I'm finally[...][N]
+Friends[...] I'm finally[N]
 comin'[...] down[...][A][EyesClose][X]
 ##KoletteDeath
 [MidRight][Kolette]
-All I wanted was[...] freedom[...][N]
-Was I[...] wrong[...]?[A][EyesClose][X]
+All I wanted was freedom[...][N]
+Was I wrong[...]?[A][EyesClose][X]
 ##PallasDeath
 [MidRight][Pallas]
-Pfah[...] What a miserable[...][N]
+Pfah[...] What a miserable[N]
 way to go[...][A][EyesClose][X]
 ##EmblemDeath
 [MidRight][Emblem]
@@ -464,20 +477,20 @@ Must keep[...] running[...][A][EyesClose][X]
 ##MeilieDeath
 [MidRight][Meilie]
 I[...] did well[...][N]
-Didn't[...] I[...]?[A][EyesClose][X]
+Didn't I[...]?[A][EyesClose][X]
 ##ShionDeath
 [MidRight][Shion]
-I thought this[...] was[N]
+I thought this was[N]
 my calling[...] Judy[...][A][EyesClose][X]
 
 //raiders
 ##EsketitDeath
 [MidRight][Esketit]
-I thought I[...] found my[...][N]
+I thought I found my[...][N]
 reason[...][A][EyesClose][X]
 ##GloriaDeath
 [MidRight][Gloria]
-I'll be one[...] with nature[...][N]
+I'll be one with nature[...][N]
 soon enough[...][A][EyesClose][X]
 ##PipsyDeath
 [MidRight][Pipsy]
@@ -486,7 +499,7 @@ any of you[...][A][EyesClose][X]
 ##SonDeath
 [MidRight][Son]
 Cassius[...] My boy[...][N]
-Don't[...] be afraid[...][A][EyesClose][X]
+Don't be afraid[...][A][EyesClose][X]
 ##HartDeath
 [MidRight][Hart]
 Damn[...] Ma[...] Sis[...][N]
@@ -494,11 +507,11 @@ I'm sorry[...][A][EyesClose][X]
 ##CampbellDeath
 [MidRight][Campbell]
 Damn it[...] Not like this[...][N]
-He tried[...] to warn me[...][A][EyesClose][X]
+He tried to warn me[...][A][EyesClose][X]
 ##EdithDeath
 [MidRight][Edith]
 Please[...] My daughter[...][N]
-Christine[...][A][EyesClose] Make sure[...][N]
+Christine[...][A][EyesClose] Make sure[N]
 she'll be okay[...][A][X]
 
 //gunners
@@ -508,44 +521,44 @@ A worthy end[...] for a[N]
 man like me[...][A][EyesClose][X]
 ##DemicoDeath
 [MidRight][Demico]
-Roslin[...] Don't weep[...][N]
+Roslin[...] Don't weep[N]
 for someone like me[...][A][EyesClose][X]
 ##KarlDeath
 [MidRight][Karl]
-I'm goin'[...] to the city[...][N]
+I'm goin'[...] to the city[N]
 made of gold[...][A][EyesClose][X]
 ##WaspDeath
 [MidRight][Wasp][Smile]
 Let's see you[...] make it[N]
-without[...] me[...][A][EyesClose][X]
+without me[...][A][EyesClose][X]
 ##VictoriaDeath
 [MidRight][Victoria]
 So very close[...][N]
 So very far[...][A][EyesClose][X]
 ##LaiteuseDeath
 [MidRight][Laiteuse]
-Whoopsie[...] Guess I[...][N]
+Whoopsie[...] Guess I[N]
 goofed again[...][A][EyesClose][X]
 ##JudyDeath
 [MidRight][Judy]
-I wanted to be[...][N]
+I wanted to be[N]
 good for you[...] Shion[...][A][EyesClose][X]
 
 //poet
 ##LeonzioDeath
 [MidRight][Leonzio]
-Wait[...] You've got this[...][N]
+Wait[...] You've got this[N]
 all wrong[...][AN]
-What'll it take[...] for you[...][N]
-not to[...] kill me[...]?[A][EyesClose][X]
+What'll it take[...] for you[N]
+not to kill me[...]?[A][EyesClose][X]
 ##GuntherDeath
 [MidRight][Gunther]
-We all face death[...][N]
+We all face death[N]
 every single day[...][A][EyesClose][X]
 ##JacqwilDeath
 [MidRight][Jacqwil]
 Burn them all down[...][N]
-Do it[...] for me[...][A][EyesClose][X]
+Do it for me[...][A][EyesClose][X]
 ##PolymniaDeath
 [MidRight][Polymnia]
 Father[...] Please[...][N]
@@ -557,20 +570,20 @@ worthless scum[...][A][EyesClose][X]
 ##JulietteDeath
 [MidRight][Juliette]
 Is this my blood[...]?[N]
-That can't[...] be[...][A][EyesClose][X]
+That can't be[...][A][EyesClose][X]
 ##YosephaDeath
 [MidRight][Yosepha][ToggleSmile]
 It'll be okay[...][N]
-You'll all[...] shine[...][A][EyesClose][X]
+You'll all shine[...][A][EyesClose][X]
 
 //seek
 ##PhespherDeath
 [MidRight][Phespher]
 Oof[...] Guess that's it[...][N]
-Hope[...] I'll be missed[...][A][EyesClose][X]
+Hope I'll be missed[...][A][EyesClose][X]
 ##NadjaDeath
 [MidRight][Nadja]
-I just wanted[...][N]
+I just wanted[N]
 more time[...][A][EyesClose][X]
 ##LeviaDeath
 [MidRight][Levia]
@@ -582,25 +595,25 @@ Who are you[...] breathing[N]
 down my neck[...]?[A][EyesClose][X]
 ##JebetDeath
 [MidRight][Jebet]
-What I wouldn't give[...][N]
+What I wouldn't give[N]
 for peaceful times[...][A][EyesClose][X]
 ##WontDeath
 [MidRight][Wont][ToggleSmile]
 Wrong move, idiot[...][N]
-Prepare to be[...] haunted[...][A][EyesClose][X]
+Prepare to be haunted[...][A][EyesClose][X]
 ##WrenDeath
 [MidRight][Wren]
 No[...] I[...] I'm too[N]
-young to[...] die[...][A][EyesClose][X]
+young to die[...][A][EyesClose][X]
 
 //prst
 ##SaewynnDeath
 [MidRight][Saewynn]
-I finally found[...][N]
+I finally found[N]
 a reason to live[...][A][EyesClose][X]
 ##EllieDeath
 [MidRight][Ellie]
-Life was kind[...] And now[...][N]
+Life was kind[...] And now[N]
 I pray the next, too[...][A][EyesClose][X]
 ##SeleneDeath
 [MidRight][Selene]
@@ -609,7 +622,7 @@ I deserve this[...][A][EyesClose][X]
 ##NinaDeath
 [MidRight][Nina]
 To have done so much[...][N]
-I'm proud[...] how I lived[...][A][EyesClose][X]
+I'm proud how I lived[...][A][EyesClose][X]
 ##LeviDeath
 [MidRight][Levi]
 Gods, I pray mercies[...][N]
@@ -633,36 +646,36 @@ This is the price[...][N]
 But I've done well[...][A][EyesClose][X]
 ##PaulDeath
 [MidRight][Paul]
-Why won't[...] it work[...]?[N]
+Why won't it work[...]?[N]
 My healing[...] Where are[...][A][EyesClose][X]
 ##HaustenDeath
 [MidRight][Hausten]
-Robbing the world[...][N]
+Robbing the world[N]
 of my splendor[...]?[AN]
-What more is there[...][N]
+What more is there[N]
 for you to live for[...][A][EyesClose][X]
 ##LudovicDeath
 [MidRight][Ludovic]
-No matter what[...] I can't[...][N]
+No matter what[...] I can't[N]
 escape my fate[...][A][EyesClose][X]
 ##GhevenaDeath
 [MidRight][Ghevena]
-Revenge[...] I only wanted[...][N]
+Revenge[...] I only wanted[N]
 my vengeance[...][A][EyesClose][X]
 ##WhirlDeath
 [MidRight][Whirl][ToggleSmile]
-I lived[...] as I wished[...][N]
-All[...] I could ask for[...][A][EyesClose][X]
+I lived as I wished[...][N]
+All I could ask for[...][A][EyesClose][X]
 
 //dhunt
 ##LuisDeath
 [MidRight][Luis]
-I suppose I'll now see[...][N]
+I suppose I'll now see[N]
 if there's[...] another[...][A][EyesClose][X]
 ##NotreDeath
 [MidRight][Notre]
 And thus, I fall[...][N]
-My honor[...] in tatters[...][A][EyesClose][X]
+My honor in tatters[...][A][EyesClose][X]
 ##WundDeath
 [MidRight][Wund]
 At least now[...] There'll be[N]
@@ -687,19 +700,19 @@ As long as you're safe[...][A][EyesClose][X]
 //lancer
 ##HeriDeath
 [MidRight][Heri]
-What[...]? But I was[...][N]
+What[...]? But I was[N]
 everyone's hero[...][A][EyesClose][X]
 ##RadagastDeath
 [MidRight][Radagast]
 I miscalculated[...] Do what[N]
-you must[...] with my body[...][A][EyesClose][X]
+you must with my body[...][A][EyesClose][X]
 ##FourfingerDeath
 [MidRight][Fourfinger]
-I[...] I have to[...][N]
+I[...] I have to[N]
 make it home[...][A][EyesClose][X]
 ##KelainoDeath
 [MidRight][Kelaino]
-Closer[...] Tell the Closer[...][N]
+Closer[...] Tell the Closer[N]
 what happened today[...][A][EyesClose][X]
 ##NelsonDeath
 [MidRight][Nelson]
@@ -707,11 +720,11 @@ I'll never prove myself[...][N]
 Not like this[...][A][EyesClose][X]
 ##NaomiDeath
 [MidRight][Naomi]
-I[...] wanted to believe[...][N]
-I deserve[...] happiness[...][A][EyesClose][X]
+I[...] wanted to believe[N]
+I deserve happiness[...][A][EyesClose][X]
 ##PhaedraDeath
 [MidRight][Phaedra][ToggleSmile]
-This is what[...] I wanted[...][N]
+This is what I wanted[...][N]
 It's so[...] very good[...][A][EyesClose][X]
 
 //brawl
@@ -722,10 +735,10 @@ my reason[...][A][EyesClose][X]
 ##FeefasnanDeath
 [MidRight][Feefasnan][ToggleSmile]
 The creature[...] It's granted[N]
-me peace[...] at last[...][A][EyesClose][X]
+me peace at last[...][A][EyesClose][X]
 ##BrieDeath
 [MidRight][Brie]
-Oof[...] Don't think I'm[...][N]
+Oof[...] Don't think I'm[N]
 walking this one off[...][A][EyesClose][X]
 ##ArsofDeath
 [MidRight][Arsof][ToggleSmile]
@@ -733,8 +746,8 @@ Never stop fighting[...][N]
 Never lose hope[...][A][EyesClose][X]
 ##MyloDeath
 [MidRight][Mylo]
-No fair[...] I haven't seen[...][N]
-that move[...] before[...][A][EyesClose][X]
+No fair[...] I haven't seen[N]
+that move before[...][A][EyesClose][X]
 ##LeovetusDeath
 [MidRight][Leovetus]
 The weak fall[...][N]
@@ -751,15 +764,15 @@ I'm proud[...] of what[N]
 I've done[...][A][EyesClose][X]
 ##YajirushiDeath
 [MidRight][Yajirushi]
-Yasi[...] Get out[...][N]
+Yasi[...] Get out[N]
 while you can[...][A][EyesClose][X]
 ##YasakiDeath
 [MidRight][Yasaki]
-Yaji[...] Don't you[...][N]
+Yaji[...] Don't you[N]
 dare run away[...][A][EyesClose][X]
 ##AmmiDeath
 [MidRight][Ammi]
-I wanted[...] so much[N]
+I wanted so much[N]
 more[...] Was I wrong[...]?[A][EyesClose][X]
 ##SarinaDeath
 [MidRight][Sarina]
@@ -771,7 +784,7 @@ I'll gladly[...] let this[N]
 land reclaim me[...][A][EyesClose][X]
 ##CorDeath
 [MidRight][Cor]
-Nat[...] I did it[...][N]
+Nat[...] I did it[N]
 all for you[...][A][EyesClose][X]
 
 //sky
@@ -797,12 +810,12 @@ This day comes for all[...][N]
 I choose not to fear it[...][A][EyesClose][X]
 ##PeregrineDeath
 [MidRight][Peregrine][ToggleSmile]
-Frankly, it's a miracle[...][N]
-I made it[...] this far[...][A][EyesClose][X]
+Frankly, it's a miracle[N]
+I made it this far[...][A][EyesClose][X]
 ##MervynDeath
 [MidRight][Mervyn][ToggleSmile]
 Mama[...] Your boy's[N]
-goin' down[...] a hero[...][A][EyesClose][X]
+goin' down a hero[...][A][EyesClose][X]
 
 //scale
 ##AtiliusDeath
@@ -812,28 +825,28 @@ what I knew well[...][A][EyesClose][X]
 ##CelesteDeath
 [MidRight][Celeste]
 Ouch[...] I'll be[...][N]
-I have to be[...] fine[...][A][EyesClose][X]
+I have to be fine[...][A][EyesClose][X]
 ##MerileeDeath
 [MidRight][Merilee]
 It's my time[...][N]
 No escaping it[...][A][EyesClose][X]
 ##ShassoDeath
 [MidRight][Shasso]
-Ha! That was[...] nothing[...][N]
-I feel a second[...] wind[...][A][EyesClose][X]
+Ha! That was nothing[...][N]
+I feel a second wind[...][A][EyesClose][X]
 ##RiverDeath
 [MidRight][River]
-Why must[...] it come to[N]
+Why must it come to[N]
 an end[...] like this[...]?[A][EyesClose][X]
 ##HocanteDeath
 [MidRight][Hocante]
-You'd better[...] bury me[...][N]
+You'd better bury me[N]
 with all my gold[...][A][EyesClose][X]
 ##WitoldDeath
 [MidRight][Witold]
-Doesn't matter[...] if I[...][N]
+Doesn't matter if I[N]
 die now[...][A][EyesClose] Wyverns[...][N]
-are still[...] superior[...][A][X]
+are still superior[...][A][X]
 
 //apoth
 ##LeizeDeath
@@ -847,29 +860,29 @@ See what grows[...][A][EyesClose][X]
 ##JimDeath
 [MidRight][Jim]
 Willow[...] I hope my[N]
-affection[...] finds you[...][A][EyesClose][X]
+affection finds you[...][A][EyesClose][X]
 ##DalaiDeath
 [MidRight][Dalai]
 Lin[...] I thought I'd[N]
-make my way[...] to you[...][A][EyesClose][X]
+make my way to you[...][A][EyesClose][X]
 ##EttoDeath
 [MidRight][Etto]
 Aw, man[...] I really[N]
 beefed it[...][A][EyesClose][X]
 ##AlexandrusDeath
 [MidRight][Alexandrus]
-I should've known this[...][N]
+I should've known this[N]
 a losing battle[...][A][EyesClose][X]
 ##NaoDeath
 [MidRight][Nao]
 Was my analysis[...] wrong[...]?[N]
-Has it[...] always been[...]?[A][EyesClose][X]
+Has it always been[...]?[A][EyesClose][X]
 
 //circ
 ##CompassDeath
 [MidRight][Compass]
 Papa[...] I'm sorry[...][N]
-I'll find[...] you[...][A][EyesClose][X]
+I'll find you[...][A][EyesClose][X]
 ##KatrinDeath
 [MidRight][Katrin]
 I faltered[...][N]
@@ -881,11 +894,11 @@ Woe is me[...][A][EyesClose][X]
 ##EmberDeath
 [MidRight][Ember]
 Frost[...] We've really[N]
-come[...] so far[...][A][EyesClose][X]
+come so far[...][A][EyesClose][X]
 ##BrugarisDeath
 [MidRight][Brugaris]
 Was my technique flawed[...]?[N]
-Maybe it wasn't[...] round[...][A][EyesClose][X]
+Maybe it wasn't round[...][A][EyesClose][X]
 ##TenneyDeath
 [MidRight][Tenney]
 Maybe I should've sat back[...][N]
@@ -903,18 +916,18 @@ Smite them[...] Please[...][A][EyesClose][X]
 ##QuinnDeath
 [MidRight][Quinn][ToggleSmile]
 These powers[...] I know I[N]
-did good[...] with them[...][A][EyesClose][X]
+did good with them[...][A][EyesClose][X]
 ##MargitteDeath
 [MidRight][Margitte][ToggleSmile]
-I see them[...] so clearly[...]
-So this is[...] the bound[...][A][EyesClose][X]
+I see them so clearly[...]
+So this is the bound[...][A][EyesClose][X]
 ##DamienDeath
 [MidRight][Damien]
 I've done what I can[...][N]
 Thus ends my atonement[...][A][EyesClose][X]
 ##MeansDeathDeath
 [MidRight][MeansDeath]
-Let this curse[...][N]
+Let this curse[N]
 die with me[...][A][EyesClose][X]
 ##TheUnexpectedDeath
 [MidRight][TheUnexpected]
@@ -922,60 +935,60 @@ die with me[...][A][EyesClose][X]
 ##MimiDeath
 [MidRight][Mimi]
 Yikes[...] Guess that's[N]
-it[...] for Mimi[...][A][EyesClose][X]
+it for Mimi[...][A][EyesClose][X]
 
 //nobl
 ##MarleniDeath
 [MidRight][Marleni]
 Damn it[...] Promise you'll[N]
-be alright[...] without me[...][A][EyesClose][X]
+be alright without me[...][A][EyesClose][X]
 ##OpheliaDeath
 [MidRight][Ophelia]
 Noelle[...] I'll miss[N]
-you[...] most of all[...][A][EyesClose][X]
+you most of all[...][A][EyesClose][X]
 ##CherrylDeath
 [MidRight][Cherryl]
 My friends[...] Please be[N]
-alright[...] without me[...][A][EyesClose][X]
+alright without me[...][A][EyesClose][X]
 ##CatoDeath
 [MidRight][Cato]
 Damn[...] It was getting[N]
 so interesting, too[...][A][EyesClose][X]
 ##YujinDeath
 [MidRight][Yujin]
-I'll[...] never make it[...][N]
+I'll never make it[...][N]
 Never make it home[...][A][EyesClose][X]
 ##AscellaDeath
 [MidRight][Ascella]
 Don't let this be forgotten[...][N]
-Let my house[...] be known[...][A][EyesClose][X]
+Let my house be known[...][A][EyesClose][X]
 ##ClarisseDeath
 [MidRight][Clarisse]
 My lot in life[...][N]
-It's never[...] changed[...][A][EyesClose][X]
+It's never changed[...][A][EyesClose][X]
 
 //duelist
 ##FrancescaDeath
 [MidRight][Francesca]
-Fuck being born[...] in this[N]
+Fuck being born in this[N]
 piece of shit place[...][AN][EyesClose]
-Fuck all the fucking[...][N]
+Fuck all the fucking[N]
 piece of shit people[...][A][X]
 ##FelicityDeath
 [MidRight][Felicity]
-At least I died[...][N]
+At least I died[N]
 living my own way[...][A][EyesClose][X]
 ##CardamDeath
 [MidRight][Cardam]
 My fire's burning out[...][N]
-Is this[...] losing[...]?[A][EyesClose][X]
+Is this losing[...]?[A][EyesClose][X]
 ##AnnaDeath
 [MidRight][Anna]
 Don't be sad, Jake[...][N]
 Just find a new Anna[...][A][EyesClose][X]
 ##RevatiDeath
 [MidRight][Revati]
-I can no longer[...][N]
+I can no longer[N]
 carry out your will[...][A][EyesClose][X]
 ##HalloranDeath
 [MidRight][Halloran]
@@ -984,7 +997,7 @@ I'm sure of it[...][A][EyesClose][X]
 ##VaughnDeath
 [MidRight][Vaughn]
 Someone[...] Tell my story[...][N]
-Pass down[...] my legacy[...][A][EyesClose][X]
+Pass down my legacy[...][A][EyesClose][X]
 
 //drive
 ##BertramDeath
@@ -997,7 +1010,7 @@ Whoops[...] Well, at[N]
 least it was fun[...][A][EyesClose][X]
 ##FrostDeath
 [MidRight][Frost]
-Ember[...] Thank you[...][N]
+Ember[...] Thank you[N]
 for being at my side[...][A][EyesClose][X]
 ##AlvaDeath
 [MidRight][Alva]
@@ -1009,12 +1022,12 @@ What a strange life I've[N]
 lived[...] I liked it[...][A][EyesClose][X]
 ##AuriDeath
 [MidRight][Auri]
-I'm[...] dying[...]?[N]
-No, that can't[...] be[...][A][EyesClose][X]
+I'm dying[...]?[N]
+No, that can't be[...][A][EyesClose][X]
 ##RikkiaDeath
 [MidRight][Rikkia]
-It's not[...] shotput[...]?[AN][EyesClose]
-I thought[...] the skills[...][N]
+It's not shotput[...]?[AN][EyesClose]
+I thought[...] the skills[N]
 would transfer[...][A][X]
 
 //arti

@@ -26,6 +26,90 @@ Rallying Cry[X]
 Bonuses based on source[N]
 Noble's skill levels.[X]
 
+##SappingStanceLabel
+Sapping Stnc.[X]
+##SappingStanceDesc1
+0.9x Atk/AS/Prt/Avo.[X]
+##SappingStanceDesc2
+0.8x Atk/AS/Prt/Avo.[X]
+##SappingStanceDesc3
+0.7x Atk/AS/Prt/Avo.[X]
+
+##HazeCurtainLabel
+Haze Curtain[X]
+##HazeCurtainDesc1
+0.9x Hit.[X]
+##HazeCurtainDesc2
+0.8x Hit.[X]
+##HazeCurtainDesc3
+0.7x Hit.[X]
+
+##CharmingCircleLabel
+Charm. Circle[X]
+##CharmingCircleDesc1
+0.9x Atk/AS/Hit/Crit.[X]
+##CharmingCircleDesc2
+0.7x Atk/AS/Hit/Crit.[X]
+
+##AtrophicCircleLabel
+Atrop. Circle[X]
+##AtrophicCircleDesc1
+0.9x Prt/Luc, -2 Mov.[X]
+##AtrophicCircleDesc2
+0.7x Prt/Luc, -3 Mov.[X]
+
+##SoulShieldLabel
+Soul Shield[X]
+##SoulShieldDesc1
+1.3x Prt/Luc.[X]
+##SoulShieldDesc2
+1.6x Prt/Luc.[X]
+##SoulChargeLabel
+Soul Charge[X]
+##SoulChargeDesc1
+1.3x Atk/Hit.[X]
+##SoulChargeDesc2
+1.6x Atk/Hit.[X]
+
+
+##HerbBoostLabel
+Herb Boost[X]
+##HerbBoostDesc1
+1.1x Atk/AS.[X]
+##HerbBoostDesc2
+1.3x Atk/AS.[X]
+##HerbBoostDesc3
+1.5x Atk/AS.[X]
+
+##FuryHerbLabel
+Fury Herb[X]
+##FuryHerbDesc1
+1.5x Atk.[X]
+##FuryHerbDesc2
+2.0x Atk.[X]
+##FuryHerbDesc3
+3.0x Atk.[X]
+
+##SluggishHerbLabel
+Sluggish Herb[X]
+##SluggishHerbDesc1
+0.9x AS, -1 Mov.[X]
+##SluggishHerbDesc2
+0.8x AS, -2 Mov.[X]
+
+##FragileHerbLabel
+Fragile Herb[X]
+##FragileHerbDesc1
+0.9x Atk/Prt.[X]
+##FragileHerbDesc2
+0.8x Atk/Prt.[X]
+
+##CorrosiveHerbLabel
+Corrosive Herb[X]
+##CorrosiveHerbDesc
+0.9x Atk/Prt/AS/[N]
+Hit/Avo/Crit/Luc.[X]
+
 ##ResonantRoarLabel
 Resonant Roar[X]
 ##ResonantRoarDesc

@@ -1,0 +1,18 @@
+##Quest1_10x
+quest placeholder[X]
+
+##Quest1_10x_Desc
+desc here[N]
+Danger lies ahead.[X]
+
+##Quest1_10x_Bobby
+[MidLeft][Nathan][MidRight][Bobby]
+That one's real simple.[AN]
+[A][X]
+
+##Quest1_10x_System
+quest[A][X]
+
+##Quest1_10x_Done
+[MidLeft][Nathan][MidRight][Bobby]
+done[A][X]
